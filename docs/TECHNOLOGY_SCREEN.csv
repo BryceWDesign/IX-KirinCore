@@ -1,0 +1,16 @@
+category,2026_technology_family,role_in_future_engineering,qualification_needed,currently_qualified_for_kirin,estimated_price
+Magnets,Copper normal-conducting coils,Testable low-field baseline and trim fields,thermal/electromagnetic force/insulation/AC-loss qualification,NO,UNKNOWN
+Magnets,REBCO high-temperature superconductor,Future high-field background-coil hypothesis,quench/force/cryogenic/joint/current-density/neutron-environment qualification,NO,UNKNOWN
+Power,Calibrated controllable current supply,Drive current and characterize circuit response,current sensing/ripple/bandwidth/over-current/shutdown tests,NO,UNKNOWN
+Electrical,Current and voltage metrology,Measure input energy independently,traceable instrument calibration and timing,NO,UNKNOWN
+Vacuum,Qualified vacuum enclosure and pumps,Plasma boundary and pressure control,materials/outgassing/leak/structural/safety review,NO,UNKNOWN
+Plasma diagnostics,Magnetic pickup probes and flux loops,Measure magnetic fields and flux surfaces,calibration/bandwidth/nonintrusive repeatability,NO,UNKNOWN
+Plasma diagnostics,Interferometry and Thomson scattering,Measure density and electron temperature,calibration/signal analysis/access/uncertainty,NO,UNKNOWN
+Radiation diagnostics,Bolometry and spectroscopy,Quantify losses and contamination,calibration/spectral correction/geometry,NO,UNKNOWN
+Nuclear diagnostics,Calibrated neutron and other fusion-product monitors,Discriminate nuclear events from background,qualified safety/independent controls/calibration,NO,UNKNOWN
+Thermal,Cryocooling heat exchanger and quench protection,Control cryogenic and electromagnetic heat,heat loads/thermal design/fail-safe independent review,NO,UNKNOWN
+Materials,Qualified plasma-facing and structural materials,Test plasma-wall and neutron environment,erosion/activation/cooling/mechanics/neutronics,NO,UNKNOWN
+Controls,Independent interlocks and fail-safe controls,Prevent uncontrolled operation,safety integrity/electrical isolation/emergency powerdown,NO,UNKNOWN
+Analysis,Verified MHD and kinetic codes,Independent confinement and stability predictions,code verification/benchmark validation/uncertainty,NO,UNKNOWN
+Neutronics,Validated neutron transport and shielding analysis,Assess neutron wall loads breeding and protection,geometry/material nuclear data independent review,NO,UNKNOWN
+Fuel,Regulated fuel-cycle technologies,Research scope only not an assembly guide,licensed fuel supply/tritium accountability/regulatory authorization,NO,UNKNOWN

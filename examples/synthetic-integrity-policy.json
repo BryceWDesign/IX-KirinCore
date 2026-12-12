@@ -1,0 +1,11 @@
+{
+  "limits": {
+    "coil_temperature_k":{"unit":"K","lower":250,"upper":400},
+    "vessel_strain_microstrain":{"unit":"microstrain","lower":-500,"upper":500},
+    "coolant_outlet_temperature_k":{"unit":"K","lower":250,"upper":400},
+    "vacuum_pressure_pa":{"unit":"Pa","lower":0,"upper":0.001}
+  },
+  "max_age_s":1,
+  "minimum_independent_groups":3,
+  "required_channels":["coil_temperature_k","vessel_strain_microstrain","coolant_outlet_temperature_k","vacuum_pressure_pa"]
+}

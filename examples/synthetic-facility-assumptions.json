@@ -1,0 +1,16 @@
+{
+  "plasma_assumptions": {"energy_confinement_s":5.0,"alpha_deposition_fraction":0.8},
+  "facility_assumptions": {
+    "plasma_volume_m3":1.0,
+    "neutron_capture_fraction":0.4,
+    "alpha_heat_capture_fraction":0.3,
+    "thermal_to_electric_fraction":0.3,
+    "auxiliary_heating_electric_w":4000000,
+    "magnet_electric_w":2000000,
+    "cryogenic_electric_w":1000000,
+    "vacuum_electric_w":1000000,
+    "heat_removal_electric_w":1000000,
+    "diagnostics_electric_w":1000000
+  },
+  "temperature_kev":10.0
+}

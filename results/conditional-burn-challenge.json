@@ -1,0 +1,165 @@
+{
+  "model": "Original 0D assumed tau_E / alpha retention, not observed or design-predicted",
+  "cases": [
+    {
+      "tau_E_ASSUMED_s": 0.5,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "off",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 0.5,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 0.5,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "off",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 0.5,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 2.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "off",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 2.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 2.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "off",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 2.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 1.0,
+      "stop_reason": "left_reactivity_range_low",
+      "min_T_keV": 1.0,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 5.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "off",
+      "end_T_keV": 3.335311,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 3.33531,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 5.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 3.793267,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 3.79327,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 5.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "off",
+      "end_T_keV": 12.557358,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 10.0,
+      "max_T_keV": 12.55736,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 5.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 16.313584,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 10.0,
+      "max_T_keV": 16.31358,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 10.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "off",
+      "end_T_keV": 6.150621,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 6.15062,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 10.0,
+      "alpha_deposition_ASSUMED": 0.2,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 7.021386,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 7.02139,
+      "max_T_keV": 10.0,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 10.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "off",
+      "end_T_keV": 35.569083,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 10.0,
+      "max_T_keV": 35.56908,
+      "experimental_validation": false
+    },
+    {
+      "tau_E_ASSUMED_s": 10.0,
+      "alpha_deposition_ASSUMED": 0.8,
+      "aux_heater": "on_until_2s",
+      "end_T_keV": 40.511892,
+      "stop_reason": "duration_reached",
+      "min_T_keV": 10.0,
+      "max_T_keV": 40.51189,
+      "experimental_validation": false
+    }
+  ]
+}

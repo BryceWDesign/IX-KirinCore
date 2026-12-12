@@ -1,0 +1,2336 @@
+{
+  "project": "IX-KirinCore",
+  "version": "1.0.0",
+  "checks": [
+    {
+      "name": "filament_on_axis_z=0.0",
+      "observed": 1.2402040038251652e-15,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "filament_on_axis_z=0.13",
+      "observed": 8.147150372100667e-16,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "filament_on_axis_z=0.3",
+      "observed": 6.742337796842276e-16,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "divergence_magnetic_field",
+      "observed": 3.037902604137216e-12,
+      "bound": 1e-09,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "GS_manufactured_fine_error",
+      "observed": 4.809449104777103e-06,
+      "bound": 1e-05,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "GS_refinement_17_to_33",
+      "observed": 0.26284288107491105,
+      "bound": 0.4,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "GS_refinement_33_to_65",
+      "observed": 0.2563919089637582,
+      "bound": 0.4,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "vacuum_coil_dirichlet_rel_L2",
+      "observed": 8.273953215835151e-06,
+      "bound": 0.005,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "vacuum_boundary_preserved",
+      "observed": 0.0,
+      "bound": 1e-12,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "vacuum_current_fit_training",
+      "observed": 1.2459783475325577e-19,
+      "bound": 1e-09,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "vacuum_current_fit_withheld",
+      "observed": 1.5892317435308085e-19,
+      "bound": 1e-09,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "current_bound_respected",
+      "observed": 230.00000000000009,
+      "bound": 300.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "negative_control_bound_respected",
+      "observed": 4.999999999999999,
+      "bound": 5.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "negative_control_large_field_error",
+      "observed": 1.9774585683172492,
+      "bound": 1e-05,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "geometry_19_layouts_evaluated",
+      "observed": 19.0,
+      "bound": 19.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "nine_ring_withheld_vacuum_field_less_error",
+      "observed": 0.08283346414826288,
+      "bound": 0.5,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "nine_ring_higher_copper_cost_exposed",
+      "observed": 9.582295617645938,
+      "bound": 2.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "geometry_not_fusion_claim",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "rotating_field_center_magnitude_stays_constant",
+      "observed": 2.7846126542391165e-17,
+      "bound": 1e-12,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "rotating_field_not_plasma_current_drive",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "nine_coil_finite_domain_both_directions_exit",
+      "observed": 3.0,
+      "bound": 3.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "nine_coil_vacuum_field_not_confinement",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "nine_coil_all_seeds_exit",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "MHD_acoustic_mass_energy_conservation_n64",
+      "observed": 2.754124358600072e-16,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "MHD_acoustic_mass_energy_conservation_n128",
+      "observed": 1.7418611876956134e-16,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "MHD_acoustic_mass_energy_conservation_n256",
+      "observed": 8.621772998190801e-16,
+      "bound": 1e-11,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "MHD_acoustic_first_order_convergence_64_128",
+      "observed": 0.49854842584593895,
+      "bound": 0.7,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "MHD_acoustic_first_order_convergence_128_256",
+      "observed": 0.5010917921344659,
+      "bound": 0.7,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "passive_circuit_energy_closure_j",
+      "observed": 1.1934897514720433e-14,
+      "bound": 1e-09,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "passive_induction_nonzero_second_branch_a",
+      "observed": 0.736409674835484,
+      "bound": 0.001,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "no_driving_no_induced_current",
+      "observed": 0.0,
+      "bound": 1e-14,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "no_driving_no_heating",
+      "observed": 0.0,
+      "bound": 1e-14,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "positive_DC_heating",
+      "observed": 1885.6250000000002,
+      "bound": 0.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "DT_NRL_10_keV_reactivity",
+      "observed": 9.4039548065783e-38,
+      "bound": 1e-35,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "DT_energy_partition",
+      "observed": 0.0,
+      "bound": 1e-06,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "DT_magnetic_field_requirement_exceeds_nominal",
+      "observed": 1.2371271136799717,
+      "bound": 0.2,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "short_tau_alpha_margin_negative",
+      "observed": -48065192552.39918,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "assumed_short_tau_rejects_alpha_balance",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "small_tau_fraction",
+      "observed": 2.842280802724687e-06,
+      "bound": 0.01,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "negative_engineering_gain_control",
+      "observed": -950.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "inquiry_selects_discriminating_B",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "failed_holdout_not_promoted",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "empty_evidence_rejected",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "counting_statistics_not_certification",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "no_alpha_retention_cools",
+      "observed": -3.80846359123405,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "burn_challenge_alpha_retention_sensitivity_keV",
+      "observed": 9.222047118169074,
+      "bound": 5.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "burn_challenge_conditional_not_measured",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "burn_challenge_physical_ignition_stays_false",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "short_confinement_reactivity_authority_stop",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "stronger_transport_loss_deteriorates_retention",
+      "observed": -5.291696618994692,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "thermal_screen_one_equilibrium",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "thermal_screen_net_power_near_zero",
+      "observed": 4.0745362639427185e-10,
+      "bound": 1e-06,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "thermal_screen_positive_feedback",
+      "observed": 24455.173651804966,
+      "bound": 0.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "thermal_screen_does_not_mark_physical_ignition",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "thermal_no_alpha_control_has_no_equilibrium",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "sensitivity_grid_has_negative_heating_cases",
+      "observed": 5.0,
+      "bound": 19.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "thermal_tau_conditional_threshold_is_above_four_s",
+      "observed": 4.5145470218836525,
+      "bound": 4.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "shape_preserving_reactivity_one_root",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "shape_preserving_feedback_positive",
+      "observed": 18192.668858486508,
+      "bound": 0.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "interp_root_difference_less_half_keV",
+      "observed": 0.15919905294546588,
+      "bound": 0.5,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "instant_power_cannot_identify_tau_alpha",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "same_net_heating_with_distinct_assumptions",
+      "observed": 0.0,
+      "bound": 1e-08,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "helium_ash_production_nonzero_assumed",
+      "observed": 1.5507190279070382e+18,
+      "bound": 0.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "closed_box_charge_baryon_conserved",
+      "observed": 0.0,
+      "bound": 1e-12,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "closed_box_nucleon_conservation_including_neutrons",
+      "observed": 0.0,
+      "bound": 1e-12,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "ash_depletion_reduces_conditional_final_temperature",
+      "observed": -0.6079733566909304,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "closed_box_energy_accounting_relative_residual",
+      "observed": 1.5148099153154777e-05,
+      "bound": 0.0001,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "ash_is_not_fusion_evidence",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "synthetic_integrity_control_in_range",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "integrity_no_actuation_authority",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "six_injected_software_faults_detected",
+      "observed": 6.0,
+      "bound": 6.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "synthetic_fault_campaign_not_physical_qualification",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "single_model_heating_observation_rank_one",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "two_assumed_temperatures_model_rank_two",
+      "observed": 2.0,
+      "bound": 2.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "identifiability_does_not_create_experimental_evidence",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "conditional_facility_loss_not_hidden",
+      "observed": -9911571.866127955,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "plant_omissions_not_hidden",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "synthetic_exact_poisson_control",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "statistical_count_screen_not_nuclear_confirmation",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "common_mode_neutron_candidate_rejected",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "axis_deuteron_vacuum_single_orbit_exits_positive_end",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "boris_single_orbit_energy_conserved",
+      "observed": 0.0,
+      "bound": 1e-10,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "orbit_does_not_establish_energy_confinement",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "orbit_does_not_establish_fusion",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_field_divergence",
+      "observed": 1.880440247958859e-10,
+      "bound": 1e-08,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_0_flux_drift",
+      "observed": 3.3881317890172014e-18,
+      "bound": 1e-10,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_0_transform_error",
+      "observed": 0.00016530391434291247,
+      "bound": 0.003,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_1_flux_drift",
+      "observed": 8.023096076392733e-18,
+      "bound": 1e-10,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_1_transform_error",
+      "observed": 0.0002921316575788535,
+      "bound": 0.003,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_2_flux_drift",
+      "observed": 1.2576745200831851e-17,
+      "bound": 1e-10,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_toroidal_surface_2_transform_error",
+      "observed": 0.00032116238305199274,
+      "bound": 0.003,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "manufactured_field_unbalanced_force_control",
+      "observed": 4742.929438015318,
+      "bound": 100.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "pure_toroidal_field_transform_negative_control",
+      "observed": 0.0,
+      "bound": 1e-15,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "toroidal_reference_not_real_confinement",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "offline_feedback_reduces_frozen_holdout_error",
+      "observed": 3.163325371741686e-05,
+      "bound": 1e-12,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "offline_feedback_respects_current_step",
+      "observed": 29.354328133393146,
+      "bound": 30.000001,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "offline_feedback_denies_four_faults",
+      "observed": 4.0,
+      "bound": 4.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "offline_feedback_no_hardware_authority",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "offline_feedback_not_fusion",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "common_mode_correlation_fools_pairwise_agreement",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "common_mode_frozen_audit_rejects_false_improvement",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": ">=",
+      "pass": true
+    },
+    {
+      "name": "common_mode_no_physical_actuation",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_validity_temperature_window",
+      "observed": 100.0,
+      "bound": 100.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_full_window_two_roots_fixed_tau",
+      "observed": 2.0,
+      "bound": 2.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_upper_fixed_tau_locally_stable",
+      "observed": 1.0,
+      "bound": 1.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_fixed_tau_high_root_in_range",
+      "observed": 4.545199772110209e-10,
+      "bound": 0.01,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_toy_scaling_two_roots",
+      "observed": 2.0,
+      "bound": 2.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_toy_scaling_high_root_in_range",
+      "observed": 4.334879122325219e-10,
+      "bound": 0.01,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "GS_balanced_analytic_reference",
+      "observed": 1.8331451766013172e-12,
+      "bound": 1e-08,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "GS_manufactured_counterexample_not_equilibrium",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    {
+      "name": "BH_and_Solovev_not_physical_fusion",
+      "observed": 0.0,
+      "bound": 0.0,
+      "comparison": "<=",
+      "pass": true
+    }
+  ],
+  "passed": 111,
+  "total": 111,
+  "acceptance_pass": true,
+  "numerical_demonstrations": {
+    "solovev_rel_l2_by_grid": [
+      7.136656574166069e-05,
+      1.8758193751960143e-05,
+      4.809449104777103e-06
+    ],
+    "vacuum_field_fit": {
+      "currents_a": [
+        160.00000000000023,
+        230.00000000000009
+      ],
+      "training_rms_t": 1.2459783475325577e-19,
+      "zero_current_training_rms_t": 0.0001977463635391756,
+      "max_abs_current_a": 230.00000000000009,
+      "current_l2_a": 280.1785145224382,
+      "model": "ideal-vacuum-thin-filament",
+      "withheld_rms_t": 1.5892317435308085e-19
+    },
+    "impossible_field_negative_control": {
+      "currents_a": [
+        4.999999999999999,
+        4.999999999999999
+      ],
+      "training_rms_t": 1.9774585683172492,
+      "zero_current_training_rms_t": 1.977463635391756,
+      "max_abs_current_a": 4.999999999999999,
+      "current_l2_a": 7.071067811865475,
+      "model": "ideal-vacuum-thin-filament"
+    },
+    "passive_surrogate_circuit": {
+      "final_current_a": [
+        19.93241464100284,
+        -0.736409674835484
+      ],
+      "source_work_j": 1.0107433646982311,
+      "joule_heat_j": 0.618906856064272,
+      "stored_magnetic_energy_j": 0.39183650863397107,
+      "energy_closure_error_j": -1.1934897514720433e-14,
+      "max_abs_current_a": 19.93241464100284,
+      "model": "linear-lumped-passive-surrogate",
+      "not_modeled": [
+        "plasma shape",
+        "resistive-MHD",
+        "nonlinear conductivity",
+        "mutual inductance geometry validation"
+      ]
+    },
+    "conditional_dt_assumptions": {
+      "model": "assumed_uniform_DT_zero_D_power_screen",
+      "parameters_assumed": {
+        "density_ions_m3": 1e+20,
+        "ion_temp_kev": 10.0,
+        "electron_temp_kev": 10.0,
+        "alpha_deposition": 0.8,
+        "energy_confinement_s": 1e-05,
+        "volume_m3": 1.0,
+        "auxiliary_heating_w": 0.0
+      },
+      "reactivity_m3_s": 1.100000000000001e-22,
+      "reaction_rate_m3_s": 2.7500000000000026e+17,
+      "fusion_power_w": 775453.4908560006,
+      "neutron_power_w": 621243.9898335005,
+      "alpha_power_w": 154209.50102250013,
+      "deposited_alpha_power_w": 123367.60081800011,
+      "radiative_loss_w": 16900.0,
+      "stored_thermal_energy_j": 480652.99019999994,
+      "transport_loss_w": 48065299019.99999,
+      "minimum_energy_confinement_s_MODEL_ONLY": 4.5145470218836525,
+      "magnetic_pressure_screen_t": 1.2691271136799718,
+      "beta_if_field": 786.4666165418244,
+      "alpha_balance_margin_w": -48065192552.39918,
+      "auxiliary_assisted_balance_w": -48065192552.39918,
+      "physical_fusion_demonstrated": false,
+      "stable_confinement_demonstrated": false,
+      "reactor_gain_demonstrated": false
+    },
+    "vacuum_single_particle_axial_screen": {
+      "steps_completed": 90,
+      "simulated_time_s": 9.000000000000001e-07,
+      "final_position_m": [
+        2.945280459711887e-19,
+        -6.329419412477087e-20,
+        0.4500000000000003
+      ],
+      "final_velocity_m_s": [
+        8.688002327026922e-13,
+        -5.6199788083596414e-14,
+        500000.0
+      ],
+      "initial_kinetic_energy_j": 4.1794797155e-16,
+      "max_relative_energy_error": 0.0,
+      "max_gyro_step_angle_rad": 0.0024602940985370314,
+      "gyro_resolution_warning": false,
+      "boundary_crossed": "positive_end",
+      "escaped_finite_domain": true,
+      "meaning_of_no_escape": "NO_EXIT_IN_FINITE_SIMULATED_TIME_ONLY",
+      "collisions_modeled": false,
+      "self_consistent_plasma_fields": false,
+      "energy_confinement_time_predicted": false,
+      "fusion_plasma_confinement_demonstrated": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "synthetic_integrity_faults": {
+      "scope": "FINITE_SYNTHETIC_MUTATIONS_ONLY",
+      "control_screen": "WITHIN_DECLARED_LIMITS_FOR_THIS_FRAME_ONLY",
+      "faults_tested": 6,
+      "software_checks_passed": 6,
+      "all_declared_faults_detected": true,
+      "results": [
+        {
+          "injected_fault": "overrange",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "LIMIT_BREACH:SYN-S0"
+          ],
+          "device_operation_authorized": false
+        },
+        {
+          "injected_fault": "uncertain_boundary",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "UNCERTAINTY_CROSSES_LIMIT:SYN-S0"
+          ],
+          "device_operation_authorized": false
+        },
+        {
+          "injected_fault": "common_mode_acquisition",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "INSUFFICIENT_INDEPENDENT_ACQUISITION_GROUPS"
+          ],
+          "device_operation_authorized": false
+        },
+        {
+          "injected_fault": "stale_channel",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "UNHEALTHY_OR_STALE:SYN-S0"
+          ],
+          "device_operation_authorized": false
+        },
+        {
+          "injected_fault": "unhealthy_channel",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "UNHEALTHY_OR_STALE:SYN-S0"
+          ],
+          "device_operation_authorized": false
+        },
+        {
+          "injected_fault": "missing_required",
+          "detected_by_declared_rule": true,
+          "reason_codes": [
+            "MISSING_REQUIRED:vacuum_pressure_pa"
+          ],
+          "device_operation_authorized": false
+        }
+      ],
+      "sensor_reliability_or_coverage_established": false,
+      "reactor_safety_qualified": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "identifiability_one_measurement": {
+      "temperature_kev": [
+        10.0
+      ],
+      "hypothetical_net_power_w_m3": [
+        10337.002778000126
+      ],
+      "normalized_log_parameter_sensitivity": [
+        [
+          0.6233766233766227,
+          0.8
+        ]
+      ],
+      "numerical_rank": 1,
+      "singular_values": [
+        1.0141984098648744
+      ],
+      "relative_condition_number": null,
+      "both_unknowns_locally_distinguishable_in_model": false,
+      "actual_confinement_time_measured": false,
+      "actual_alpha_retention_measured": false,
+      "validated_diagnostic_noise_model": false,
+      "experimental_fusion_evidence": false,
+      "scope": "LOCAL_ZERO_DIMENSIONAL_ASSUMPTION_IDENTIFIABILITY_ONLY"
+    },
+    "identifiability_multiple_temperatures": {
+      "temperature_kev": [
+        5.0,
+        20.0
+      ],
+      "hypothetical_net_power_w_m3": [
+        -45435.59625265263,
+        254878.52511189488
+      ],
+      "normalized_log_parameter_sensitivity": [
+        [
+          1.0,
+          0.3033333333333337
+        ],
+        [
+          0.3265306122448978,
+          0.8
+        ]
+      ],
+      "numerical_rank": 2,
+      "singular_values": [
+        1.2305019545665439,
+        0.5696475152689197
+      ],
+      "relative_condition_number": 2.160111159241426,
+      "both_unknowns_locally_distinguishable_in_model": true,
+      "actual_confinement_time_measured": false,
+      "actual_alpha_retention_measured": false,
+      "validated_diagnostic_noise_model": false,
+      "experimental_fusion_evidence": false,
+      "scope": "LOCAL_ZERO_DIMENSIONAL_ASSUMPTION_IDENTIFIABILITY_ONLY"
+    },
+    "conditional_facility_accounting": {
+      "model_fusion_output_w": 775453.4908560006,
+      "modeled_alpha_source_w": 154209.50102250013,
+      "modeled_neutron_source_w": 621243.9898335005,
+      "credited_fusion_thermal_w": 294760.44624015025,
+      "conditional_electric_generation_w": 88428.13387204507,
+      "declared_electrical_loads_w": {
+        "auxiliary_heating_electric_w": 4000000.0,
+        "magnet_electric_w": 2000000.0,
+        "cryogenic_electric_w": 1000000.0,
+        "vacuum_electric_w": 1000000.0,
+        "heat_removal_electric_w": 1000000.0,
+        "diagnostics_electric_w": 1000000.0
+      },
+      "total_declared_electrical_load_w": 10000000.0,
+      "conditional_net_electric_w": -9911571.866127955,
+      "conditional_positive_wall_plug_margin": false,
+      "fuel_cycle_power_accounted": false,
+      "neutron_blanket_qualified": false,
+      "fusion_reactor_physically_demonstrated": false,
+      "actual_net_electricity_demonstrated": false,
+      "scope": "DECLARED_INPUTS_ONLY__NOT_COMPLETE_PLANT_ACCOUNTING"
+    },
+    "synthetic_neutron_candidate_count_screen": {
+      "candidate_count_screen_passed": true,
+      "distinct_acquisition_groups": 2,
+      "bonferroni_per_channel_threshold": 0.005,
+      "channels": [
+        {
+          "id": "SYN-COUNT-0",
+          "acquisition_group": "SYN-GRP-0",
+          "signal_counts": 100,
+          "background_counts": 10,
+          "observed_excess_rate_counts_per_s": 90.0,
+          "one_sided_exact_null_p_value": 4.004760594627724e-20,
+          "null_hypothesis": "EQUAL_ON_OFF_BACKGROUND_RATE",
+          "isotope_identification_performed": false,
+          "fusion_ignition_demonstrated": false
+        },
+        {
+          "id": "SYN-COUNT-1",
+          "acquisition_group": "SYN-GRP-1",
+          "signal_counts": 100,
+          "background_counts": 10,
+          "observed_excess_rate_counts_per_s": 90.0,
+          "one_sided_exact_null_p_value": 4.004760594627724e-20,
+          "null_hypothesis": "EQUAL_ON_OFF_BACKGROUND_RATE",
+          "isotope_identification_performed": false,
+          "fusion_ignition_demonstrated": false
+        }
+      ],
+      "assumptions": "INDEPENDENT_POISSON_COUNTS__KNOWN_EXPOSURE__NO_RESPONSE_CORRECTION",
+      "spectral_or_isotopic_identity_confirmed": false,
+      "independent_nuclear_fusion_evidence": false,
+      "reactor_performance_demonstrated": false
+    },
+    "assumed_transport": {
+      "assumed_tau_e_s": 1.2831610333297814e-05,
+      "end_rate_s_inv": 77218.56754935041,
+      "radial_rate_s_inv": 713.9735756724426,
+      "required_tau_e_s_idealized": 4.5145470218836525,
+      "tau_fraction_of_requirement": 2.842280802724687e-06,
+      "transport_parameters_measured": false,
+      "confinement_predictive": false,
+      "alpha_budget_positive": false
+    },
+    "copper_dc_screen": {
+      "conductor_length_m": 21.991148575128552,
+      "resistance_20c_ohm": 0.030170000000000002,
+      "resistive_power_w": 1885.6250000000002,
+      "current_density_a_m2": 19894367.886486918,
+      "ideal_dc_only": true
+    },
+    "acoustic_l2_error_by_grid": [
+      1.2803459591826802e-06,
+      6.38314462488734e-07,
+      3.19854137953828e-07
+    ],
+    "falsification_probe": {
+      "selected": [
+        "B"
+      ],
+      "scores": [
+        {
+          "probe": "B",
+          "minimum_pairwise_sigma": 3.0,
+          "mean_pairwise_sigma": 4.0
+        }
+      ],
+      "evidence_used_to_select": "model_forecasts_and_noise_only",
+      "model_truth_established": false
+    },
+    "thermal_stability_screen": {
+      "temperature_authority_kev": [
+        1.0,
+        50.0
+      ],
+      "equilibria": [
+        {
+          "temperature_kev": 9.60229570273229,
+          "derivative_w_m3_per_kev": 24455.173651804966,
+          "local_thermal_classification": "locally_unstable",
+          "linear_response_timescale_s_MODEL_ONLY": 1.96544500989272,
+          "physical_burn_stability_demonstrated": false
+        }
+      ],
+      "source_terms_assumed": true,
+      "heating_off": true,
+      "closed_loop_control_modeled": false,
+      "plasma_instabilities_modeled": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "reactivity_interpolation_crosscheck": {
+      "method": "log-log shape preserving PCHIP interpolation of same NRL six values",
+      "temperature_authority_kev": [
+        1.0,
+        50.0
+      ],
+      "roots": [
+        {
+          "temperature_kev": 9.443096649786824,
+          "slope_w_m3_per_kev": 18192.668858486508,
+          "local_thermal_classification": "locally_unstable"
+        }
+      ],
+      "independent_reactivity_measurements": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "instant_power_parameter_degeneracy": {
+      "matched_alternative_exists": true,
+      "temperature_kev": 10.0,
+      "baseline_assumed_tau_e_s": 5,
+      "baseline_assumed_alpha_deposition": 0.8,
+      "alternative_assumed_tau_e_s": 10.0,
+      "alternative_assumed_alpha_deposition": 0.48831168831168864,
+      "single_sample_heating_difference_w_m3": 0.0,
+      "one_instant_of_power_does_not_identify_tau_or_alpha": true,
+      "physical_fusion_demonstrated": false
+    },
+    "burn_assumption_grid": {
+      "temperature_kev": 10.0,
+      "cases": [
+        {
+          "assumed_tau_e_s": 0.5,
+          "assumed_alpha_deposition": 0.2,
+          "net_heating_w_m3": -947364.0801954998,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 0.5,
+          "assumed_alpha_deposition": 0.5,
+          "net_heating_w_m3": -901101.2298887498,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 0.5,
+          "assumed_alpha_deposition": 0.8,
+          "net_heating_w_m3": -854838.3795819997,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 0.5,
+          "assumed_alpha_deposition": 1.0,
+          "net_heating_w_m3": -823996.4793774998,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 2.0,
+          "assumed_alpha_deposition": 0.2,
+          "net_heating_w_m3": -226384.59489549993,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 2.0,
+          "assumed_alpha_deposition": 0.5,
+          "net_heating_w_m3": -180121.7445887499,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 2.0,
+          "assumed_alpha_deposition": 0.8,
+          "net_heating_w_m3": -133858.89428199985,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 2.0,
+          "assumed_alpha_deposition": 1.0,
+          "net_heating_w_m3": -103016.99407749984,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 3.0,
+          "assumed_alpha_deposition": 0.2,
+          "net_heating_w_m3": -146275.76319549995,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 3.0,
+          "assumed_alpha_deposition": 0.5,
+          "net_heating_w_m3": -100012.91288874992,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 3.0,
+          "assumed_alpha_deposition": 0.8,
+          "net_heating_w_m3": -53750.06258199988,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 3.0,
+          "assumed_alpha_deposition": 1.0,
+          "net_heating_w_m3": -22908.16237749986,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 5.0,
+          "assumed_alpha_deposition": 0.2,
+          "net_heating_w_m3": -82188.69783549996,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 5.0,
+          "assumed_alpha_deposition": 0.5,
+          "net_heating_w_m3": -35925.84752874992,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 5.0,
+          "assumed_alpha_deposition": 0.8,
+          "net_heating_w_m3": 10337.002778000126,
+          "model_self_heating": true
+        },
+        {
+          "assumed_tau_e_s": 5.0,
+          "assumed_alpha_deposition": 1.0,
+          "net_heating_w_m3": 41178.90298250015,
+          "model_self_heating": true
+        },
+        {
+          "assumed_tau_e_s": 10.0,
+          "assumed_alpha_deposition": 0.2,
+          "net_heating_w_m3": -34123.39881549997,
+          "model_self_heating": false
+        },
+        {
+          "assumed_tau_e_s": 10.0,
+          "assumed_alpha_deposition": 0.5,
+          "net_heating_w_m3": 12139.451491250074,
+          "model_self_heating": true
+        },
+        {
+          "assumed_tau_e_s": 10.0,
+          "assumed_alpha_deposition": 0.8,
+          "net_heating_w_m3": 58402.30179800012,
+          "model_self_heating": true
+        },
+        {
+          "assumed_tau_e_s": 10.0,
+          "assumed_alpha_deposition": 1.0,
+          "net_heating_w_m3": 89244.20200250014,
+          "model_self_heating": true
+        }
+      ],
+      "positive_cases": 5,
+      "total_cases": 20,
+      "robust_positive_across_stated_assumptions": false,
+      "assumptions_not_measured": true,
+      "stable_confinement_demonstrated": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "closed_box_ash": {
+      "assumptions": {
+        "density_ions_m3": 1e+20,
+        "initial_temperature_keV": 10.0,
+        "energy_confinement_s": 5,
+        "alpha_deposition_fraction": 0.8,
+        "deuterium_fraction": 0.5,
+        "auxiliary_heating_w_m3": 0.0,
+        "heating_switch_off_s": 0.0,
+        "transport_loss_multiplier": 1.0,
+        "duration_s": 5
+      },
+      "assumes_no_external_heating": true,
+      "integrated_net_heating_j_m3": 89245.83143308414,
+      "thermal_energy_change_j_m3": 89244.47954885906,
+      "numerical_energy_balance_residual_j_m3": 1.3518842250778107,
+      "trajectory": {
+        "time_s": [
+          0.0,
+          0.05,
+          0.1,
+          0.15000000000000002,
+          0.2,
+          0.25,
+          0.30000000000000004,
+          0.35000000000000003,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6000000000000001,
+          0.65,
+          0.7000000000000001,
+          0.75,
+          0.8,
+          0.8500000000000001,
+          0.9,
+          0.9500000000000001,
+          1.0,
+          1.05,
+          1.1,
+          1.1500000000000001,
+          1.2000000000000002,
+          1.25,
+          1.3,
+          1.35,
+          1.4000000000000001,
+          1.4500000000000002,
+          1.5,
+          1.55,
+          1.6,
+          1.6500000000000001,
+          1.7000000000000002,
+          1.75,
+          1.8,
+          1.85,
+          1.9000000000000001,
+          1.9500000000000002,
+          2.0,
+          2.0500000000000003,
+          2.1,
+          2.15,
+          2.2,
+          2.25,
+          2.3000000000000003,
+          2.35,
+          2.4000000000000004,
+          2.45,
+          2.5,
+          2.5500000000000003,
+          2.6,
+          2.6500000000000004,
+          2.7,
+          2.75,
+          2.8000000000000003,
+          2.85,
+          2.9000000000000004,
+          2.95,
+          3.0,
+          3.0500000000000003,
+          3.1,
+          3.1500000000000004,
+          3.2,
+          3.25,
+          3.3000000000000003,
+          3.35,
+          3.4000000000000004,
+          3.45,
+          3.5,
+          3.5500000000000003,
+          3.6,
+          3.6500000000000004,
+          3.7,
+          3.75,
+          3.8000000000000003,
+          3.85,
+          3.9000000000000004,
+          3.95,
+          4.0,
+          4.05,
+          4.1000000000000005,
+          4.15,
+          4.2,
+          4.25,
+          4.3,
+          4.3500000000000005,
+          4.4,
+          4.45,
+          4.5,
+          4.55,
+          4.6000000000000005,
+          4.65,
+          4.7,
+          4.75,
+          4.800000000000001,
+          4.8500000000000005,
+          4.9,
+          4.95,
+          5.0
+        ],
+        "temperature_keV": [
+          10.0,
+          10.011487540802634,
+          10.023069840475769,
+          10.034748178316743,
+          10.046523854029129,
+          10.058398188106539,
+          10.070372522225014,
+          10.082448219644244,
+          10.094626665617815,
+          10.106909267812773,
+          10.11929745673872,
+          10.131792686186696,
+          10.144396433678132,
+          10.157110200924121,
+          10.169935514295304,
+          10.182873925302633,
+          10.195927011089353,
+          10.209096374934449,
+          10.22238364676793,
+          10.235790483698239,
+          10.249318570552123,
+          10.26296962042736,
+          10.276745375258608,
+          10.290647606396853,
+          10.304678115202734,
+          10.31883873365422,
+          10.333131324968987,
+          10.347557784241953,
+          10.36212003909837,
+          10.376820050362944,
+          10.39165981274543,
+          10.406641355543188,
+          10.421766743361175,
+          10.437038076849907,
+          10.452457493461884,
+          10.468027168227048,
+          10.483749314547824,
+          10.499626185014316,
+          10.515660072240262,
+          10.53185330972038,
+          10.548208272709735,
+          10.564727379125769,
+          10.581413090473731,
+          10.598267912796159,
+          10.61529439764719,
+          10.632495143092429,
+          10.64987279473519,
+          10.667430046769885,
+          10.685169643063446,
+          10.70309437826562,
+          10.721207098949051,
+          10.739510704780097,
+          10.758008149721311,
+          10.776702443266645,
+          10.795596651710373,
+          10.81469389945083,
+          10.833997370330085,
+          10.853510309010685,
+          10.873236022390714,
+          10.893177881058365,
+          10.913339320787346,
+          10.933723844074445,
+          10.954335021720661,
+          10.97517649445732,
+          10.996251974618696,
+          11.017565247862667,
+          11.039120174941052,
+          11.060920693521263,
+          11.082970820061039,
+          11.105274651738078,
+          11.127836368436407,
+          11.15066023479147,
+          11.173750602295963,
+          11.197111911468486,
+          11.220748694087273,
+          11.244665575491181,
+          11.268867276950411,
+          11.293358618109327,
+          11.318144519504022,
+          11.343230005157238,
+          11.368620205253434,
+          11.394320358896918,
+          11.420335816955998,
+          11.446672044996346,
+          11.47333462630679,
+          11.500329265020966,
+          11.52766178933834,
+          11.555338154848352,
+          11.58336444796144,
+          11.611746889451053,
+          11.640491838110771,
+          11.669605794530922,
+          11.699095404999255,
+          11.728967465530415,
+          11.759228926029166,
+          11.78988689459258,
+          11.820948641956546,
+          11.852421606092296,
+          11.884313396958811,
+          11.916631801417298,
+          11.949384788314216
+        ],
+        "helium_ash_density_m3": [
+          0.0,
+          1.3761461317971056e+16,
+          2.7546005024165092e+16,
+          4.135387339683123e+16,
+          5.518531229670893e+16,
+          6.904057122986781e+16,
+          8.291990341186165e+16,
+          9.682356583323248e+16,
+          1.1075181932639811e+17,
+          1.2470492863395787e+17,
+          1.3868316247845237e+17,
+          1.5268679363361437e+17,
+          1.6671609899714787e+17,
+          1.8077135966507536e+17,
+          1.948528610076925e+17,
+          2.0896089274717178e+17,
+          2.2309574903685843e+17,
+          2.3725772854230115e+17,
+          2.5144713452406374e+17,
+          2.6566427492236432e+17,
+          2.799094624435885e+17,
+          2.9418301464872826e+17,
+          3.08485254043795e+17,
+          3.228165081722613e+17,
+          3.371771097095836e+17,
+          3.5156739655986304e+17,
+          3.659877119547011e+17,
+          3.804384045543088e+17,
+          3.9491982855093216e+17,
+          4.0943234377465517e+17,
+          4.239763158016465e+17,
+          4.385521160649165e+17,
+          4.531601219676526e+17,
+          4.6780071699920774e+17,
+          4.82474290853811e+17,
+          4.9718123955208006e+17,
+          5.119219655654131e+17,
+          5.2669687794333946e+17,
+          5.415063924439149e+17,
+          5.5635093166724685e+17,
+          5.7123092519223955e+17,
+          5.8614680971665e+17,
+          6.010990292005508e+17,
+          6.160880350132995e+17,
+          6.311142860841132e+17,
+          6.46178249056356e+17,
+          6.61280398445648e+17,
+          6.764212168019054e+17,
+          6.91601194875432e+17,
+          7.068208317871775e+17,
+          7.220806352032923e+17,
+          7.373811215141012e+17,
+          7.527228160176346e+17,
+          7.681062531078505e+17,
+          7.835319764676915e+17,
+          7.990005392671256e+17,
+          8.145125043663194e+17,
+          8.300684445241051e+17,
+          8.45668942611904e+17,
+          8.613145918332742e+17,
+          8.770059959492608e+17,
+          8.927437695097274e+17,
+          9.085285380908586e+17,
+          9.243609385390296e+17,
+          9.40241619221243e+17,
+          9.561712402823444e+17,
+          9.721504739092334e+17,
+          9.881800046022939e+17,
+          1.004260529454282e+18,
+          1.0203927584369079e+18,
+          1.0365774146953695e+18,
+          1.0528152348510941e+18,
+          1.0691069693129619e+18,
+          1.0854533825972927e+18,
+          1.101855253656885e+18,
+          1.1183133762194159e+18,
+          1.134828559135512e+18,
+          1.1514016267368209e+18,
+          1.1680334192044232e+18,
+          1.1847247929479393e+18,
+          1.2014766209956943e+18,
+          1.2182897933963308e+18,
+          1.2351652176322557e+18,
+          1.2521038190453432e+18,
+          1.2691065412753213e+18,
+          1.2861743467112837e+18,
+          1.3033082169568e+18,
+          1.3205091533090998e+18,
+          1.337778177252841e+18,
+          1.3551163309689866e+18,
+          1.3725246778593298e+18,
+          1.390004303087243e+18,
+          1.4075563141352422e+18,
+          1.4251818413799823e+18,
+          1.4428820386853297e+18,
+          1.4606580840141824e+18,
+          1.4785111800597379e+18,
+          1.496442554896937e+18,
+          1.5144534626548513e+18,
+          1.5325451842108012e+18,
+          1.5507190279070382e+18
+        ]
+      },
+      "ash_exhaust_modeled": false,
+      "fuel_replenishment_modeled": false,
+      "time_s": 5.0,
+      "end_temperature_keV": 11.949384788314216,
+      "end_ash_density_m3": 1.5507190279070382e+18,
+      "initial_deuterium_density_m3": 5e+19,
+      "fuel_consumed_fraction_of_initial_deuterium": 0.031014380558140764,
+      "end_terms": {
+        "reaction_rate_m3_s": 3.643069578783412e+17,
+        "deuterium_density_m3": 4.8449280972092965e+19,
+        "tritium_density_m3": 4.8449280972092965e+19,
+        "helium_ash_density_m3": 1.5507190279070382e+18,
+        "electron_density_m3": 1e+20,
+        "ion_density_m3": 9.844928097209296e+19,
+        "thermal_energy_j_m3": 569897.4697488591,
+        "alpha_deposited_w_m3": 163431.5467445641,
+        "bremsstrahlung_w_m3": 19046.895568053224,
+        "transport_w_m3": 113979.49394977182,
+        "net_heating_w_m3": 30405.157226739087,
+        "charge_balance_proxy_m3": 1e+20,
+        "cumulative_emitted_neutrons_m3": 1.5507190279070382e+18,
+        "initial_nucleon_inventory_proxy_m3": 2.5e+20,
+        "nucleon_inventory_including_neutrons_m3": 2.5e+20,
+        "effective_charge_zeff": 1.0310143805581409
+      },
+      "stop_reason": "duration_reached",
+      "reaction_modeled_not_measured": true,
+      "stable_confinement_demonstrated": false,
+      "physical_fusion_ignition_demonstrated": false
+    },
+    "finite_domain_vacuum_fieldlines": {
+      "lines": [
+        {
+          "seed_m": [
+            0.03,
+            0.0,
+            0.0
+          ],
+          "forward": {
+            "seed_m": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "sign": 1,
+            "arc_length_m": 0.45009435527158054,
+            "last_position_m": [
+              0.03775211596034218,
+              -4.471716210769995e-18,
+              0.45
+            ],
+            "boundary_crossed": "positive_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "backward": {
+            "seed_m": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "sign": -1,
+            "arc_length_m": 0.45009435527158054,
+            "last_position_m": [
+              0.03775211596034218,
+              -4.383077132881904e-18,
+              -0.45
+            ],
+            "boundary_crossed": "negative_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "both_directions_exit": true
+        },
+        {
+          "seed_m": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "forward": {
+            "seed_m": [
+              0.1,
+              0.0,
+              0.0
+            ],
+            "sign": 1,
+            "arc_length_m": 0.45107789819907224,
+            "last_position_m": [
+              0.1261582972915376,
+              -3.819540610846298e-18,
+              0.45
+            ],
+            "boundary_crossed": "positive_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "backward": {
+            "seed_m": [
+              0.1,
+              0.0,
+              0.0
+            ],
+            "sign": -1,
+            "arc_length_m": 0.45107789819907224,
+            "last_position_m": [
+              0.12615829729153757,
+              -3.934173892743092e-18,
+              -0.45
+            ],
+            "boundary_crossed": "negative_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "both_directions_exit": true
+        },
+        {
+          "seed_m": [
+            0.17,
+            0.0,
+            0.0
+          ],
+          "forward": {
+            "seed_m": [
+              0.17,
+              0.0,
+              0.0
+            ],
+            "sign": 1,
+            "arc_length_m": 0.45330411170400614,
+            "last_position_m": [
+              0.2156281392744972,
+              -4.3291420051372755e-18,
+              0.45
+            ],
+            "boundary_crossed": "positive_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "backward": {
+            "seed_m": [
+              0.17,
+              0.0,
+              0.0
+            ],
+            "sign": -1,
+            "arc_length_m": 0.45330411170400614,
+            "last_position_m": [
+              0.2156281392744972,
+              -4.23194255001002e-18,
+              -0.45
+            ],
+            "boundary_crossed": "negative_end",
+            "exited_domain": true,
+            "closed_magnetic_surface_demonstrated": false,
+            "plasma_confinement_demonstrated": false,
+            "status": "vacuum_geometry_only"
+          },
+          "both_directions_exit": true
+        }
+      ],
+      "open_both_directions_count": 3,
+      "all_lines_open_within_screen": true,
+      "source": "prescribed vacuum thin-filament fields, no plasma currents",
+      "plasma_confinement_demonstrated": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "conditional_burn_dynamics": {
+      "low_alpha": {
+        "end_T_keV": 3.3353110268360715,
+        "stop": "duration_reached"
+      },
+      "high_alpha": {
+        "end_T_keV": 12.557358145005146,
+        "stop": "duration_reached"
+      }
+    },
+    "manufactured_toroidal_reference": {
+      "equilibrium_assumed": false,
+      "coil_generated_field": false,
+      "math_divergence_t_per_m": 1.880440247958859e-10,
+      "unbalanced_lorentz_force_n_m3": 4742.929438015318,
+      "surfaces": [
+        {
+          "surface_radius_m": 0.05,
+          "toroidal_turns": 24,
+          "rotational_transform_analytic": 0.19183326093250877,
+          "rotational_transform_trace": 0.19166795701816586,
+          "max_flux_drift_wb_per_radian": 3.3881317890172014e-18,
+          "min_major_cylindrical_radius_m": 1.1500000071244876,
+          "max_major_cylindrical_radius_m": 1.25,
+          "mathematical_nested_flux_surface": true,
+          "physical_coil_source_verified": false,
+          "self_consistent_plasma_equilibrium": false,
+          "stable_finite_length_confinement": false,
+          "fusion_ignition_demonstrated": false
+        },
+        {
+          "surface_radius_m": 0.1,
+          "toroidal_turns": 24,
+          "rotational_transform_analytic": 0.1913321718896224,
+          "rotational_transform_trace": 0.19104004023204355,
+          "max_flux_drift_wb_per_radian": 8.023096076392733e-18,
+          "min_major_cylindrical_radius_m": 1.100000077702636,
+          "max_major_cylindrical_radius_m": 1.3,
+          "mathematical_nested_flux_surface": true,
+          "physical_coil_source_verified": false,
+          "self_consistent_plasma_equilibrium": false,
+          "stable_finite_length_confinement": false,
+          "fusion_ignition_demonstrated": false
+        },
+        {
+          "surface_radius_m": 0.18,
+          "toroidal_turns": 24,
+          "rotational_transform_analytic": 0.18982771135953783,
+          "rotational_transform_trace": 0.18950654897648583,
+          "max_flux_drift_wb_per_radian": 1.2576745200831851e-17,
+          "min_major_cylindrical_radius_m": 1.0200000069847053,
+          "max_major_cylindrical_radius_m": 1.38,
+          "mathematical_nested_flux_surface": true,
+          "physical_coil_source_verified": false,
+          "self_consistent_plasma_equilibrium": false,
+          "stable_finite_length_confinement": false,
+          "fusion_ignition_demonstrated": false
+        }
+      ],
+      "pure_toroidal_control": {
+        "surface_radius_m": 0.1,
+        "toroidal_turns": 24,
+        "rotational_transform_analytic": 0.0,
+        "rotational_transform_trace": 0.0,
+        "max_flux_drift_wb_per_radian": 0.0,
+        "min_major_cylindrical_radius_m": 1.3,
+        "max_major_cylindrical_radius_m": 1.3,
+        "mathematical_nested_flux_surface": true,
+        "physical_coil_source_verified": false,
+        "self_consistent_plasma_equilibrium": false,
+        "stable_finite_length_confinement": false,
+        "fusion_ignition_demonstrated": false
+      },
+      "physical_fusion_gate_passed": false,
+      "interpretation": "Prescribed nested toroidal flux surfaces, not a realizable coil/plasma design."
+    },
+    "model_credibility_crosscheck": {
+      "model_authority_keV": [
+        0.2,
+        100.0
+      ],
+      "reactivity_reference": "Bosch-Hale 1992 Table VII D-T Maxwellian fit",
+      "original_NRL_table_still_default_in_legacy_models": true,
+      "reactivity_comparison": [
+        {
+          "temperature_kev": 1.0,
+          "NRL_6_knot_m3_s": 5.5000000000000095e-27,
+          "BH_m3_s": 6.85688424959328e-27,
+          "NRL_relative_difference_percent": -19.788641607502054
+        },
+        {
+          "temperature_kev": 2.0,
+          "NRL_6_knot_m3_s": 2.6000000000000014e-25,
+          "BH_m3_s": 2.977426340919893e-25,
+          "NRL_relative_difference_percent": -12.676261230472075
+        },
+        {
+          "temperature_kev": 5.0,
+          "NRL_6_knot_m3_s": 1.3000000000000012e-23,
+          "BH_m3_s": 1.3657833184867878e-23,
+          "NRL_relative_difference_percent": -4.816526721066627
+        },
+        {
+          "temperature_kev": 7.0,
+          "NRL_6_knot_m3_s": 3.665659652436821e-23,
+          "BH_m3_s": 4.179257587034642e-23,
+          "NRL_relative_difference_percent": -12.28921462489323
+        },
+        {
+          "temperature_kev": 10.0,
+          "NRL_6_knot_m3_s": 1.100000000000001e-22,
+          "BH_m3_s": 1.1361654705836232e-22,
+          "NRL_relative_difference_percent": -3.1831165019514995
+        },
+        {
+          "temperature_kev": 15.0,
+          "NRL_6_knot_m3_s": 2.4085572850549306e-22,
+          "BH_m3_s": 2.7399296107880726e-22,
+          "NRL_relative_difference_percent": -12.094191194854487
+        },
+        {
+          "temperature_kev": 20.0,
+          "NRL_6_knot_m3_s": 4.2000000000000016e-22,
+          "BH_m3_s": 4.330201895538215e-22,
+          "NRL_relative_difference_percent": -3.006831983339431
+        },
+        {
+          "temperature_kev": 30.0,
+          "NRL_6_knot_m3_s": 5.796969003256538e-22,
+          "BH_m3_s": 6.680782799096394e-22,
+          "NRL_relative_difference_percent": -13.22919517693938
+        },
+        {
+          "temperature_kev": 40.0,
+          "NRL_6_knot_m3_s": 7.286152903789134e-22,
+          "BH_m3_s": 7.997634213159322e-22,
+          "NRL_relative_difference_percent": -8.896147165614499
+        },
+        {
+          "temperature_kev": 50.0,
+          "NRL_6_knot_m3_s": 8.699999999999975e-22,
+          "BH_m3_s": 8.64908494548689e-22,
+          "NRL_relative_difference_percent": 0.5886756209933175
+        }
+      ],
+      "fixed_5s_confinement_assumed_roots": [
+        {
+          "temperature_kev": 9.29987636483883,
+          "derivative_w_m3_per_kev": 19463.623586349247,
+          "classification": "locally_unstable_in_0D_model",
+          "measured": false,
+          "plasma_confined": false
+        },
+        {
+          "temperature_kev": 94.55483773445452,
+          "derivative_w_m3_per_kev": -12292.375462973723,
+          "classification": "locally_stable_in_0D_model",
+          "measured": false,
+          "plasma_confined": false
+        }
+      ],
+      "toy_power_degraded_tau_roots": [
+        {
+          "temperature_kev": 7.813010105431508,
+          "derivative_w_m3_per_kev": 5682.4975033600585,
+          "classification": "locally_unstable_in_0D_model",
+          "measured": false,
+          "plasma_confined": false
+        },
+        {
+          "temperature_kev": 23.409518965433488,
+          "derivative_w_m3_per_kev": -12541.018535819603,
+          "classification": "locally_stable_in_0D_model",
+          "measured": false,
+          "plasma_confined": false
+        }
+      ],
+      "toy_tau_scaling": "tau_E(T)=5s*[P_alpha_deposited(T)/P_alpha_deposited(10keV)]^-0.6; illustrative normalization, NOT ISS04 prediction",
+      "manufactured_field_inconsistency": {
+        "samples": [
+          {
+            "r_m": 1.3,
+            "psi_wb_per_radian": 0.0009600000000000001,
+            "inferred_pprime_pa_per_wb_if_F_constant": -173860.65690150775
+          },
+          {
+            "r_m": 1.2,
+            "psi_wb_per_radian": 0.0009600000000000001,
+            "inferred_pprime_pa_per_wb_if_F_constant": -212206.5906736737
+          },
+          {
+            "r_m": 1.0999999999999999,
+            "psi_wb_per_radian": 0.0009600000000000001,
+            "inferred_pprime_pa_per_wb_if_F_constant": -264022.6252108217
+          }
+        ],
+        "same_psi_requires_different_pressure_gradients": true,
+        "is_solved_equilibrium": false
+      },
+      "Solovev_force_balanced_idealized_reference": {
+        "points": [
+          {
+            "r_m": 1.09,
+            "z_m": -0.08,
+            "GS_residual_wb_m2": -5.551115123125783e-17,
+            "force_residual_n_m3": 1.1368683772161603e-13
+          },
+          {
+            "r_m": 1.19,
+            "z_m": 0.06,
+            "GS_residual_wb_m2": -5.551115123125783e-17,
+            "force_residual_n_m3": 1.2710574864626038e-13
+          },
+          {
+            "r_m": 1.32,
+            "z_m": 0.09,
+            "GS_residual_wb_m2": -5.551115123125783e-17,
+            "force_residual_n_m3": 1.8331451766013172e-12
+          }
+        ],
+        "closed_contour": {
+          "psi_wb_per_radian": 0.0018289151999999948,
+          "inner_radius_m": 1.0665833300778709,
+          "outer_radius_m": 1.3199999999999998,
+          "closed_polodial_contour_mathematically": true,
+          "coil_source_verified": false,
+          "plasma_stability_demonstrated": false
+        }
+      },
+      "physical_fusion_ignition_demonstrated": false,
+      "stable_physical_confinement_demonstrated": false,
+      "validated_external_coils_for_Solovev": false,
+      "confinement_from_geometry_computed": false
+    },
+    "offline_feedback_falsification": {
+      "healthy": {
+        "schema": "kirincore.offline-feedback.v1",
+        "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+        "proposal_status": "FROZEN_AUDIT_IMPROVED",
+        "sensor_issues": [],
+        "proposed_currents_a": [
+          145.34086819002533,
+          193.35432813339315,
+          122.3408681900254
+        ],
+        "hardware_actuation_authorized": false,
+        "plasma_confinement_demonstrated": false,
+        "fusion_ignition_demonstrated": false,
+        "requested_delta_a": [
+          17.340868190025333,
+          29.354328133393146,
+          17.3408681900254
+        ],
+        "training_residual_before_rms_t": 3.0970867039461e-05,
+        "training_predicted_after_rms_t": 9.010286835167092e-07,
+        "audit_before_rms_t": 3.238065953985757e-05,
+        "audit_after_rms_t": 7.474058224407088e-07,
+        "audit_points_never_used_for_fit": true,
+        "audit_uses_hidden_synthetic_disturbance_only": true
+      },
+      "faults": {
+        "stale": {
+          "schema": "kirincore.offline-feedback.v1",
+          "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+          "proposal_status": "BLOCKED",
+          "sensor_issues": [
+            "STALE_OR_FUTURE_SENSOR"
+          ],
+          "proposed_currents_a": null,
+          "hardware_actuation_authorized": false,
+          "plasma_confinement_demonstrated": false,
+          "fusion_ignition_demonstrated": false
+        },
+        "biased": {
+          "schema": "kirincore.offline-feedback.v1",
+          "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+          "proposal_status": "BLOCKED",
+          "sensor_issues": [
+            "SENSOR_DISAGREEMENT"
+          ],
+          "proposed_currents_a": null,
+          "hardware_actuation_authorized": false,
+          "plasma_confinement_demonstrated": false,
+          "fusion_ignition_demonstrated": false
+        },
+        "shared_acquisition": {
+          "schema": "kirincore.offline-feedback.v1",
+          "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+          "proposal_status": "BLOCKED",
+          "sensor_issues": [
+            "INDEPENDENT_CHANNELS_REQUIRED",
+            "NONINDEPENDENT_OR_REUSED_SENSOR"
+          ],
+          "proposed_currents_a": null,
+          "hardware_actuation_authorized": false,
+          "plasma_confinement_demonstrated": false,
+          "fusion_ignition_demonstrated": false
+        },
+        "uncalibrated": {
+          "schema": "kirincore.offline-feedback.v1",
+          "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+          "proposal_status": "BLOCKED",
+          "sensor_issues": [
+            "UNCALIBRATED_SENSOR"
+          ],
+          "proposed_currents_a": null,
+          "hardware_actuation_authorized": false,
+          "plasma_confinement_demonstrated": false,
+          "fusion_ignition_demonstrated": false
+        }
+      },
+      "all_synthetic": true,
+      "real_plasma_confinement_proven": false
+    },
+    "common_mode_sensor_counterexample": {
+      "schema": "kirincore.offline-feedback.v1",
+      "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+      "proposal_status": "FROZEN_AUDIT_NO_IMPROVEMENT",
+      "sensor_issues": [],
+      "proposed_currents_a": [
+        114.99999999999991,
+        170.00000000000003,
+        135.00000000000009
+      ],
+      "hardware_actuation_authorized": false,
+      "plasma_confinement_demonstrated": false,
+      "fusion_ignition_demonstrated": false,
+      "requested_delta_a": [
+        -20.00000000000009,
+        10.000000000000036,
+        -14.99999999999991
+      ],
+      "training_residual_before_rms_t": 1.1988335482895076e-05,
+      "training_predicted_after_rms_t": 1.150804188705336e-20,
+      "audit_before_rms_t": 0.0,
+      "audit_after_rms_t": 1.1682722722022496e-05,
+      "audit_points_never_used_for_fit": true,
+      "audit_uses_hidden_synthetic_disturbance_only": true,
+      "counterexample": "BOTH_ACQUISITION_GROUPS_SHARE_UNDECLARED_COMMON_MODE_BIAS"
+    },
+    "layout_search": {
+      "target_field_t": "uniform Bz (vacuum diagnostic only)",
+      "training_points": 15,
+      "selection_validation_points": 15,
+      "frozen_audit_points": 5,
+      "current_bound_a": 600.0,
+      "wire_radius_assumed_m": 0.003,
+      "result": [
+        {
+          "layout": "pair-r0.45-z0.18",
+          "coils": 2,
+          "withheld_rms_t": 8.158706864926015e-06,
+          "training_rms_t": 4.175286136306048e-06,
+          "frozen_audit_rms_t": 6.285679548341921e-06,
+          "assumed_dc_copper_w": 28.545154164889194,
+          "peak_current_a": 90.98767503557026,
+          "pareto_nondominated": true
+        },
+        {
+          "layout": "triple-r0.45-z0.18",
+          "coils": 3,
+          "withheld_rms_t": 4.754584801230236e-06,
+          "training_rms_t": 1.8360483897185372e-06,
+          "frozen_audit_rms_t": 3.7180993634155763e-06,
+          "assumed_dc_copper_w": 64.68313896248496,
+          "peak_current_a": 129.2547989378431,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "pair-r0.45-z0.30",
+          "coils": 2,
+          "withheld_rms_t": 6.782164397718317e-06,
+          "training_rms_t": 4.2327798642477954e-06,
+          "frozen_audit_rms_t": 5.857464204810473e-06,
+          "assumed_dc_copper_w": 50.73591147268325,
+          "peak_current_a": 121.30371591339524,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.45-z0.30",
+          "coils": 3,
+          "withheld_rms_t": 1.4880925303795368e-06,
+          "training_rms_t": 4.921462767410439e-07,
+          "frozen_audit_rms_t": 1.066234777610062e-06,
+          "assumed_dc_copper_w": 31.30842525493532,
+          "peak_current_a": 91.47221786139016,
+          "pareto_nondominated": true
+        },
+        {
+          "layout": "pair-r0.45-z0.42",
+          "coils": 2,
+          "withheld_rms_t": 1.4605398586380262e-05,
+          "training_rms_t": 8.6324816994697e-06,
+          "frozen_audit_rms_t": 1.1918482774677164e-05,
+          "assumed_dc_copper_w": 104.77342906780892,
+          "peak_current_a": 174.31788596611082,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.45-z0.42",
+          "coils": 3,
+          "withheld_rms_t": 1.101048004192727e-06,
+          "training_rms_t": 4.4183743038655184e-07,
+          "frozen_audit_rms_t": 8.912361635243557e-07,
+          "assumed_dc_copper_w": 44.35482302513349,
+          "peak_current_a": 104.7335619170865,
+          "pareto_nondominated": true
+        },
+        {
+          "layout": "pair-r0.60-z0.18",
+          "coils": 2,
+          "withheld_rms_t": 7.2097486331021025e-06,
+          "training_rms_t": 4.075476676611266e-06,
+          "frozen_audit_rms_t": 5.761567842527456e-06,
+          "assumed_dc_copper_w": 56.343313014439246,
+          "peak_current_a": 110.70524392603613,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.60-z0.18",
+          "coils": 3,
+          "withheld_rms_t": 2.0188007069412678e-06,
+          "training_rms_t": 7.676949367636682e-07,
+          "frozen_audit_rms_t": 1.564370334790771e-06,
+          "assumed_dc_copper_w": 417.94007081432005,
+          "peak_current_a": 247.3059073961299,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "pair-r0.60-z0.30",
+          "coils": 2,
+          "withheld_rms_t": 1.2238141055646515e-06,
+          "training_rms_t": 4.518042964997644e-07,
+          "frozen_audit_rms_t": 9.008712218762528e-07,
+          "assumed_dc_copper_w": 81.90695374030598,
+          "peak_current_a": 133.4772929510306,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.60-z0.30",
+          "coils": 3,
+          "withheld_rms_t": 1.1229808748888156e-06,
+          "training_rms_t": 4.128841698861488e-07,
+          "frozen_audit_rms_t": 8.515263698932258e-07,
+          "assumed_dc_copper_w": 86.25286387802547,
+          "peak_current_a": 136.9248292219021,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "pair-r0.60-z0.42",
+          "coils": 2,
+          "withheld_rms_t": 4.910677174917761e-06,
+          "training_rms_t": 2.9532871605936547e-06,
+          "frozen_audit_rms_t": 4.0655011481358105e-06,
+          "assumed_dc_copper_w": 134.28353129564837,
+          "peak_current_a": 170.90642111162967,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.60-z0.42",
+          "coils": 3,
+          "withheld_rms_t": 3.0108613379824454e-07,
+          "training_rms_t": 9.718617689488929e-08,
+          "frozen_audit_rms_t": 2.0915470669550152e-07,
+          "assumed_dc_copper_w": 75.64027765233011,
+          "peak_current_a": 121.75656027682265,
+          "pareto_nondominated": true
+        },
+        {
+          "layout": "pair-r0.75-z0.18",
+          "coils": 2,
+          "withheld_rms_t": 5.708028271674634e-06,
+          "training_rms_t": 3.270077796256804e-06,
+          "frozen_audit_rms_t": 4.589812016555882e-06,
+          "assumed_dc_copper_w": 99.86909548899492,
+          "peak_current_a": 131.82796707875553,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.75-z0.18",
+          "coils": 3,
+          "withheld_rms_t": 9.577284256775101e-07,
+          "training_rms_t": 3.5886707436399177e-07,
+          "frozen_audit_rms_t": 7.347294226526979e-07,
+          "assumed_dc_copper_w": 1962.518052697051,
+          "peak_current_a": 556.2269276321758,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "pair-r0.75-z0.30",
+          "coils": 2,
+          "withheld_rms_t": 2.4568542859559104e-06,
+          "training_rms_t": 1.3429383041582958e-06,
+          "frozen_audit_rms_t": 1.9294347813624327e-06,
+          "assumed_dc_copper_w": 129.3888327623194,
+          "peak_current_a": 150.05151827720562,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.75-z0.30",
+          "coils": 3,
+          "withheld_rms_t": 6.628670881638334e-07,
+          "training_rms_t": 2.449092553198714e-07,
+          "frozen_audit_rms_t": 5.034492490894986e-07,
+          "assumed_dc_copper_w": 277.2353390888271,
+          "peak_current_a": 208.92570368965107,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "pair-r0.75-z0.42",
+          "coils": 2,
+          "withheld_rms_t": 1.0029988939628006e-06,
+          "training_rms_t": 6.178257601081902e-07,
+          "frozen_audit_rms_t": 8.553060558970095e-07,
+          "assumed_dc_copper_w": 184.34516689006483,
+          "peak_current_a": 179.10506784817008,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "triple-r0.75-z0.42",
+          "coils": 3,
+          "withheld_rms_t": 3.476534136575613e-07,
+          "training_rms_t": 1.2548980738900055e-07,
+          "frozen_audit_rms_t": 2.5937786427055e-07,
+          "assumed_dc_copper_w": 146.89065284024727,
+          "peak_current_a": 158.65548408359555,
+          "pareto_nondominated": false
+        },
+        {
+          "layout": "nine-coil-staggered",
+          "coils": 9,
+          "withheld_rms_t": 2.494000746951597e-08,
+          "training_rms_t": 1.3884523375710803e-09,
+          "frozen_audit_rms_t": 1.0164298881438615e-08,
+          "assumed_dc_copper_w": 724.8075010654449,
+          "peak_current_a": 270.1689903561134,
+          "pareto_nondominated": true
+        }
+      ],
+      "fusion_capability_inferred": false,
+      "note": "Pareto selection uses only validation and copper cost, not frozen audit. Real conductor temperature, AC losses, structural stress, quench protection and plasma response not modeled."
+    },
+    "vacuum_rotating_drive": {
+      "field_rms_t": 0.0001256637062119999,
+      "plasma_current_drive_demonstrated": false
+    }
+  },
+  "physical_fusion_gates": {
+    "finite_length_stability": "NOT_DEMONSTRATED",
+    "full_plasma_coil_feedback": "NOT_DEMONSTRATED",
+    "achieved_hot_dense_confined_plasma": "NOT_DEMONSTRATED",
+    "full_plant_net_energy": "NOT_DEMONSTRATED",
+    "independent_nuclear_fusion_evidence": "NOT_PRESENT"
+  },
+  "fusion_ignition_demonstrated": false,
+  "hardware_validation": false,
+  "interpretation": "Acceptance checks test code and bounded physics identities, NOT device viability."
+}

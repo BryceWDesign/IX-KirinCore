@@ -1,0 +1,14 @@
+include LICENSE
+include NOTICE
+include CHANGELOG.md
+include CONTRIBUTING.md
+include .gitattributes
+include .gitignore
+include .github/workflows/ci.yml
+include SHA256SUMS
+recursive-include docs *.md *.csv
+recursive-include examples *.json
+recursive-include figures *.png *.json
+recursive-include results *.json
+recursive-include tests *.py
+recursive-include scripts *.py

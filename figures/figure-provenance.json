@@ -1,0 +1,25 @@
+{
+  "source": "recomputed by scripts/generate_figures.py",
+  "empirical_measurements": false,
+  "layout_points": 19,
+  "grid_nodes": [
+    17,
+    33,
+    65
+  ],
+  "relative_errors": [
+    7.136656574166069e-05,
+    1.8758193751960143e-05,
+    4.809449104777103e-06
+  ],
+  "burn-thermal-stability.png": {
+    "source": "scripts/generate_thermal_research.py",
+    "data": "results/thermal-stability-research.json",
+    "evidence": "conditional numerical model, no physical measurements"
+  },
+  "model-observability.png": {
+    "source": "scripts/generate_evidence_figures.py",
+    "data": "results/model-observability.json",
+    "evidence": "assumed 0D model only; no measured plasma, hardware or validated sensor error"
+  }
+}

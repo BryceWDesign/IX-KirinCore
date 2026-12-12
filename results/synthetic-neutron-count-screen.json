@@ -1,0 +1,36 @@
+{
+  "evidence_class": "SYNTHETIC",
+  "screen": {
+    "candidate_count_screen_passed": true,
+    "distinct_acquisition_groups": 2,
+    "bonferroni_per_channel_threshold": 0.005,
+    "channels": [
+      {
+        "id": "SYN-COUNT-A",
+        "acquisition_group": "SYN-DAQ-A",
+        "signal_counts": 100,
+        "background_counts": 10,
+        "observed_excess_rate_counts_per_s": 90.0,
+        "one_sided_exact_null_p_value": 4.004760594627724e-20,
+        "null_hypothesis": "EQUAL_ON_OFF_BACKGROUND_RATE",
+        "isotope_identification_performed": false,
+        "fusion_ignition_demonstrated": false
+      },
+      {
+        "id": "SYN-COUNT-B",
+        "acquisition_group": "SYN-DAQ-B",
+        "signal_counts": 100,
+        "background_counts": 10,
+        "observed_excess_rate_counts_per_s": 90.0,
+        "one_sided_exact_null_p_value": 4.004760594627724e-20,
+        "null_hypothesis": "EQUAL_ON_OFF_BACKGROUND_RATE",
+        "isotope_identification_performed": false,
+        "fusion_ignition_demonstrated": false
+      }
+    ],
+    "assumptions": "INDEPENDENT_POISSON_COUNTS__KNOWN_EXPOSURE__NO_RESPONSE_CORRECTION",
+    "spectral_or_isotopic_identity_confirmed": false,
+    "independent_nuclear_fusion_evidence": false,
+    "reactor_performance_demonstrated": false
+  }
+}

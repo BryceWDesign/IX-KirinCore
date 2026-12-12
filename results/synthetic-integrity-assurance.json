@@ -1,0 +1,141 @@
+{
+  "evidence_class": "SYNTHETIC",
+  "screen": {
+    "schema": "kirincore.diagnostic-assurance.v1",
+    "frame_id": "SYNTHETIC-DEMO-001",
+    "evidence_class": "SYNTHETIC",
+    "screen_status": "WITHIN_DECLARED_LIMITS_FOR_THIS_FRAME_ONLY",
+    "issues": [],
+    "independent_healthy_acquisition_groups": 4,
+    "channels": [
+      {
+        "name": "coil_temperature_k",
+        "sensor_id": "SYN-COIL-T",
+        "acquisition_group": "SYN-GRP-A",
+        "observed_interval": [
+          309.0,
+          311.0
+        ],
+        "declared_limit": [
+          250,
+          400
+        ],
+        "fresh_healthy": true,
+        "interval_outside": false,
+        "straddles_limit": false
+      },
+      {
+        "name": "vessel_strain_microstrain",
+        "sensor_id": "SYN-STRAIN",
+        "acquisition_group": "SYN-GRP-B",
+        "observed_interval": [
+          97.0,
+          103.0
+        ],
+        "declared_limit": [
+          -500,
+          500
+        ],
+        "fresh_healthy": true,
+        "interval_outside": false,
+        "straddles_limit": false
+      },
+      {
+        "name": "coolant_outlet_temperature_k",
+        "sensor_id": "SYN-COOL-T",
+        "acquisition_group": "SYN-GRP-C",
+        "observed_interval": [
+          313.0,
+          317.0
+        ],
+        "declared_limit": [
+          250,
+          400
+        ],
+        "fresh_healthy": true,
+        "interval_outside": false,
+        "straddles_limit": false
+      },
+      {
+        "name": "vacuum_pressure_pa",
+        "sensor_id": "SYN-PRESS",
+        "acquisition_group": "SYN-GRP-D",
+        "observed_interval": [
+          8e-05,
+          0.00012
+        ],
+        "declared_limit": [
+          0,
+          0.001
+        ],
+        "fresh_healthy": true,
+        "interval_outside": false,
+        "straddles_limit": false
+      }
+    ],
+    "device_operation_authorized": false,
+    "plasma_confinement_demonstrated": false,
+    "nuclear_fusion_evidenced": false,
+    "physical_qualification": false
+  },
+  "faults": {
+    "scope": "FINITE_SYNTHETIC_MUTATIONS_ONLY",
+    "control_screen": "WITHIN_DECLARED_LIMITS_FOR_THIS_FRAME_ONLY",
+    "faults_tested": 6,
+    "software_checks_passed": 6,
+    "all_declared_faults_detected": true,
+    "results": [
+      {
+        "injected_fault": "overrange",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "LIMIT_BREACH:SYN-COIL-T"
+        ],
+        "device_operation_authorized": false
+      },
+      {
+        "injected_fault": "uncertain_boundary",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "UNCERTAINTY_CROSSES_LIMIT:SYN-COIL-T"
+        ],
+        "device_operation_authorized": false
+      },
+      {
+        "injected_fault": "common_mode_acquisition",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "INSUFFICIENT_INDEPENDENT_ACQUISITION_GROUPS"
+        ],
+        "device_operation_authorized": false
+      },
+      {
+        "injected_fault": "stale_channel",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "UNHEALTHY_OR_STALE:SYN-COIL-T"
+        ],
+        "device_operation_authorized": false
+      },
+      {
+        "injected_fault": "unhealthy_channel",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "UNHEALTHY_OR_STALE:SYN-COIL-T"
+        ],
+        "device_operation_authorized": false
+      },
+      {
+        "injected_fault": "missing_required",
+        "detected_by_declared_rule": true,
+        "reason_codes": [
+          "MISSING_REQUIRED:vacuum_pressure_pa"
+        ],
+        "device_operation_authorized": false
+      }
+    ],
+    "sensor_reliability_or_coverage_established": false,
+    "reactor_safety_qualified": false,
+    "fusion_ignition_demonstrated": false
+  }
+}

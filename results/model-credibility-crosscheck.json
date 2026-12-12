@@ -1,0 +1,158 @@
+{
+  "model_authority_keV": [
+    0.2,
+    100.0
+  ],
+  "reactivity_reference": "Bosch-Hale 1992 Table VII D-T Maxwellian fit",
+  "original_NRL_table_still_default_in_legacy_models": true,
+  "reactivity_comparison": [
+    {
+      "temperature_kev": 1.0,
+      "NRL_6_knot_m3_s": 5.5000000000000095e-27,
+      "BH_m3_s": 6.85688424959328e-27,
+      "NRL_relative_difference_percent": -19.788641607502054
+    },
+    {
+      "temperature_kev": 2.0,
+      "NRL_6_knot_m3_s": 2.6000000000000014e-25,
+      "BH_m3_s": 2.977426340919893e-25,
+      "NRL_relative_difference_percent": -12.676261230472075
+    },
+    {
+      "temperature_kev": 5.0,
+      "NRL_6_knot_m3_s": 1.3000000000000012e-23,
+      "BH_m3_s": 1.3657833184867878e-23,
+      "NRL_relative_difference_percent": -4.816526721066627
+    },
+    {
+      "temperature_kev": 7.0,
+      "NRL_6_knot_m3_s": 3.665659652436821e-23,
+      "BH_m3_s": 4.179257587034642e-23,
+      "NRL_relative_difference_percent": -12.28921462489323
+    },
+    {
+      "temperature_kev": 10.0,
+      "NRL_6_knot_m3_s": 1.100000000000001e-22,
+      "BH_m3_s": 1.1361654705836232e-22,
+      "NRL_relative_difference_percent": -3.1831165019514995
+    },
+    {
+      "temperature_kev": 15.0,
+      "NRL_6_knot_m3_s": 2.4085572850549306e-22,
+      "BH_m3_s": 2.7399296107880726e-22,
+      "NRL_relative_difference_percent": -12.094191194854487
+    },
+    {
+      "temperature_kev": 20.0,
+      "NRL_6_knot_m3_s": 4.2000000000000016e-22,
+      "BH_m3_s": 4.330201895538215e-22,
+      "NRL_relative_difference_percent": -3.006831983339431
+    },
+    {
+      "temperature_kev": 30.0,
+      "NRL_6_knot_m3_s": 5.796969003256538e-22,
+      "BH_m3_s": 6.680782799096394e-22,
+      "NRL_relative_difference_percent": -13.22919517693938
+    },
+    {
+      "temperature_kev": 40.0,
+      "NRL_6_knot_m3_s": 7.286152903789134e-22,
+      "BH_m3_s": 7.997634213159322e-22,
+      "NRL_relative_difference_percent": -8.896147165614499
+    },
+    {
+      "temperature_kev": 50.0,
+      "NRL_6_knot_m3_s": 8.699999999999975e-22,
+      "BH_m3_s": 8.64908494548689e-22,
+      "NRL_relative_difference_percent": 0.5886756209933175
+    }
+  ],
+  "fixed_5s_confinement_assumed_roots": [
+    {
+      "temperature_kev": 9.29987636483883,
+      "derivative_w_m3_per_kev": 19463.623586349247,
+      "classification": "locally_unstable_in_0D_model",
+      "measured": false,
+      "plasma_confined": false
+    },
+    {
+      "temperature_kev": 94.55483773445452,
+      "derivative_w_m3_per_kev": -12292.375462973723,
+      "classification": "locally_stable_in_0D_model",
+      "measured": false,
+      "plasma_confined": false
+    }
+  ],
+  "toy_power_degraded_tau_roots": [
+    {
+      "temperature_kev": 7.813010105431508,
+      "derivative_w_m3_per_kev": 5682.4975033600585,
+      "classification": "locally_unstable_in_0D_model",
+      "measured": false,
+      "plasma_confined": false
+    },
+    {
+      "temperature_kev": 23.409518965433488,
+      "derivative_w_m3_per_kev": -12541.018535819603,
+      "classification": "locally_stable_in_0D_model",
+      "measured": false,
+      "plasma_confined": false
+    }
+  ],
+  "toy_tau_scaling": "tau_E(T)=5s*[P_alpha_deposited(T)/P_alpha_deposited(10keV)]^-0.6; illustrative normalization, NOT ISS04 prediction",
+  "manufactured_field_inconsistency": {
+    "samples": [
+      {
+        "r_m": 1.3,
+        "psi_wb_per_radian": 0.0009600000000000001,
+        "inferred_pprime_pa_per_wb_if_F_constant": -173860.65690150775
+      },
+      {
+        "r_m": 1.2,
+        "psi_wb_per_radian": 0.0009600000000000001,
+        "inferred_pprime_pa_per_wb_if_F_constant": -212206.5906736737
+      },
+      {
+        "r_m": 1.0999999999999999,
+        "psi_wb_per_radian": 0.0009600000000000001,
+        "inferred_pprime_pa_per_wb_if_F_constant": -264022.6252108217
+      }
+    ],
+    "same_psi_requires_different_pressure_gradients": true,
+    "is_solved_equilibrium": false
+  },
+  "Solovev_force_balanced_idealized_reference": {
+    "points": [
+      {
+        "r_m": 1.09,
+        "z_m": -0.08,
+        "GS_residual_wb_m2": -5.551115123125783e-17,
+        "force_residual_n_m3": 1.1368683772161603e-13
+      },
+      {
+        "r_m": 1.19,
+        "z_m": 0.06,
+        "GS_residual_wb_m2": -5.551115123125783e-17,
+        "force_residual_n_m3": 1.2710574864626038e-13
+      },
+      {
+        "r_m": 1.32,
+        "z_m": 0.09,
+        "GS_residual_wb_m2": -5.551115123125783e-17,
+        "force_residual_n_m3": 1.8331451766013172e-12
+      }
+    ],
+    "closed_contour": {
+      "psi_wb_per_radian": 0.0018289151999999948,
+      "inner_radius_m": 1.0665833300778709,
+      "outer_radius_m": 1.3199999999999998,
+      "closed_polodial_contour_mathematically": true,
+      "coil_source_verified": false,
+      "plasma_stability_demonstrated": false
+    }
+  },
+  "physical_fusion_ignition_demonstrated": false,
+  "stable_physical_confinement_demonstrated": false,
+  "validated_external_coils_for_Solovev": false,
+  "confinement_from_geometry_computed": false
+}

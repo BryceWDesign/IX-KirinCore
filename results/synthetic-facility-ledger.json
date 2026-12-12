@@ -1,0 +1,26 @@
+{
+  "evidence_class": "HYPOTHETICAL_PARAMETERS",
+  "result": {
+    "model_fusion_output_w": 775453.4908560006,
+    "modeled_alpha_source_w": 154209.50102250013,
+    "modeled_neutron_source_w": 621243.9898335005,
+    "credited_fusion_thermal_w": 294760.44624015025,
+    "conditional_electric_generation_w": 88428.13387204507,
+    "declared_electrical_loads_w": {
+      "auxiliary_heating_electric_w": 4000000,
+      "magnet_electric_w": 2000000,
+      "cryogenic_electric_w": 1000000,
+      "vacuum_electric_w": 1000000,
+      "heat_removal_electric_w": 1000000,
+      "diagnostics_electric_w": 1000000
+    },
+    "total_declared_electrical_load_w": 10000000,
+    "conditional_net_electric_w": -9911571.866127955,
+    "conditional_positive_wall_plug_margin": false,
+    "fuel_cycle_power_accounted": false,
+    "neutron_blanket_qualified": false,
+    "fusion_reactor_physically_demonstrated": false,
+    "actual_net_electricity_demonstrated": false,
+    "scope": "DECLARED_INPUTS_ONLY__NOT_COMPLETE_PLANT_ACCOUNTING"
+  }
+}

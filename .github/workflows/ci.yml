@@ -1,0 +1,43 @@
+name: Scientific software verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verification:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package and test dependencies
+        run: python -m pip install -e ".[test]"
+      - name: Numerical unit tests
+        run: python -m pytest -q
+      - name: Independent regression and physics controls
+        run: python -m kirincore campaign
+      - name: Synthetic structural and nuclear-evidence falsification controls
+        run: |
+          python -m kirincore integrity-faults examples/synthetic-integrity-frame.json examples/synthetic-integrity-policy.json
+          python -m kirincore candidate-neutrons examples/synthetic-neutron-candidates.json
+          python -m kirincore observability-check --temperature-kev 10 20
+          python -m kirincore facility-screen examples/synthetic-facility-assumptions.json
+          python -m kirincore orbit-check
+      - name: Manufactured topology and synthetic offline feedback checks
+        run: |
+          python -m kirincore topology-reference
+          python -m kirincore feedback-research
+      - name: Independent reactivity and force-balance research controls
+        run: python -m kirincore model-credibility
+      - name: Upper thermal root and coil feasibility falsification
+        run: python -m kirincore operating-point-audit
+      - name: Package build
+        run: python -m pip wheel --no-deps . -w dist

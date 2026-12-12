@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "project": "IX-KirinCore",
+    "release_version": "1.0.0",
+    "date": "2026-12-11",
+    "case_label": "assumed, not measured",
+    "no_experimental_data": true,
+    "reactivity_authority_keV": [
+      1.0,
+      50.0
+    ]
+  },
+  "assumption_inputs": {
+    "density_ions_m3": 1e+20,
+    "initial_temperature_keV": 10.0,
+    "energy_confinement_s": 5.0,
+    "alpha_deposition_fraction": 0.8,
+    "deuterium_fraction": 0.5,
+    "auxiliary_heating_w_m3": 0.0,
+    "heating_switch_off_s": 0.0,
+    "transport_loss_multiplier": 1.0,
+    "duration_s": 5.0
+  },
+  "stationary": {
+    "temperature_authority_kev": [
+      1.0,
+      50.0
+    ],
+    "equilibria": [
+      {
+        "temperature_kev": 9.60229570273229,
+        "derivative_w_m3_per_kev": 24455.173651804966,
+        "local_thermal_classification": "locally_unstable",
+        "linear_response_timescale_s_MODEL_ONLY": 1.96544500989272,
+        "physical_burn_stability_demonstrated": false
+      }
+    ],
+    "source_terms_assumed": true,
+    "heating_off": true,
+    "closed_loop_control_modeled": false,
+    "plasma_instabilities_modeled": false,
+    "fusion_ignition_demonstrated": false
+  },
+  "reactivity_interpolation_sensitivity": {
+    "method": "log-log shape preserving PCHIP interpolation of same NRL six values",
+    "temperature_authority_kev": [
+      1.0,
+      50.0
+    ],
+    "roots": [
+      {
+        "temperature_kev": 9.443096649786824,
+        "slope_w_m3_per_kev": 18192.668858486508,
+        "local_thermal_classification": "locally_unstable"
+      }
+    ],
+    "independent_reactivity_measurements": false,
+    "fusion_ignition_demonstrated": false
+  },
+  "conditional_confinement_threshold_at_10_keV_s": 4.5145470218836525,
+  "assumption_grid": {
+    "temperature_kev": 10.0,
+    "cases": [
+      {
+        "assumed_tau_e_s": 0.5,
+        "assumed_alpha_deposition": 0.2,
+        "net_heating_w_m3": -947364.0801954998,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 0.5,
+        "assumed_alpha_deposition": 0.5,
+        "net_heating_w_m3": -901101.2298887498,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 0.5,
+        "assumed_alpha_deposition": 0.8,
+        "net_heating_w_m3": -854838.3795819997,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 0.5,
+        "assumed_alpha_deposition": 1.0,
+        "net_heating_w_m3": -823996.4793774998,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 2.0,
+        "assumed_alpha_deposition": 0.2,
+        "net_heating_w_m3": -226384.59489549993,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 2.0,
+        "assumed_alpha_deposition": 0.5,
+        "net_heating_w_m3": -180121.7445887499,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 2.0,
+        "assumed_alpha_deposition": 0.8,
+        "net_heating_w_m3": -133858.89428199985,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 2.0,
+        "assumed_alpha_deposition": 1.0,
+        "net_heating_w_m3": -103016.99407749984,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 3.0,
+        "assumed_alpha_deposition": 0.2,
+        "net_heating_w_m3": -146275.76319549995,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 3.0,
+        "assumed_alpha_deposition": 0.5,
+        "net_heating_w_m3": -100012.91288874992,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 3.0,
+        "assumed_alpha_deposition": 0.8,
+        "net_heating_w_m3": -53750.06258199988,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 3.0,
+        "assumed_alpha_deposition": 1.0,
+        "net_heating_w_m3": -22908.16237749986,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 5.0,
+        "assumed_alpha_deposition": 0.2,
+        "net_heating_w_m3": -82188.69783549996,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 5.0,
+        "assumed_alpha_deposition": 0.5,
+        "net_heating_w_m3": -35925.84752874992,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 5.0,
+        "assumed_alpha_deposition": 0.8,
+        "net_heating_w_m3": 10337.002778000126,
+        "model_self_heating": true
+      },
+      {
+        "assumed_tau_e_s": 5.0,
+        "assumed_alpha_deposition": 1.0,
+        "net_heating_w_m3": 41178.90298250015,
+        "model_self_heating": true
+      },
+      {
+        "assumed_tau_e_s": 10.0,
+        "assumed_alpha_deposition": 0.2,
+        "net_heating_w_m3": -34123.39881549997,
+        "model_self_heating": false
+      },
+      {
+        "assumed_tau_e_s": 10.0,
+        "assumed_alpha_deposition": 0.5,
+        "net_heating_w_m3": 12139.451491250074,
+        "model_self_heating": true
+      },
+      {
+        "assumed_tau_e_s": 10.0,
+        "assumed_alpha_deposition": 0.8,
+        "net_heating_w_m3": 58402.30179800012,
+        "model_self_heating": true
+      },
+      {
+        "assumed_tau_e_s": 10.0,
+        "assumed_alpha_deposition": 1.0,
+        "net_heating_w_m3": 89244.20200250014,
+        "model_self_heating": true
+      }
+    ],
+    "positive_cases": 5,
+    "total_cases": 20,
+    "robust_positive_across_stated_assumptions": false,
+    "assumptions_not_measured": true,
+    "stable_confinement_demonstrated": false,
+    "fusion_ignition_demonstrated": false
+  },
+  "instantaneous_parameter_degeneracy": {
+    "matched_alternative_exists": true,
+    "temperature_kev": 10.0,
+    "baseline_assumed_tau_e_s": 5.0,
+    "baseline_assumed_alpha_deposition": 0.8,
+    "alternative_assumed_tau_e_s": 10.0,
+    "alternative_assumed_alpha_deposition": 0.48831168831168864,
+    "single_sample_heating_difference_w_m3": 0.0,
+    "one_instant_of_power_does_not_identify_tau_or_alpha": true,
+    "physical_fusion_demonstrated": false
+  },
+  "fixed_fuel_end_temperature_keV": 12.557358145005146,
+  "no_replenishment_ash": {
+    "assumptions": {
+      "density_ions_m3": 1e+20,
+      "initial_temperature_keV": 10.0,
+      "energy_confinement_s": 5.0,
+      "alpha_deposition_fraction": 0.8,
+      "deuterium_fraction": 0.5,
+      "auxiliary_heating_w_m3": 0.0,
+      "heating_switch_off_s": 0.0,
+      "transport_loss_multiplier": 1.0,
+      "duration_s": 5.0
+    },
+    "assumes_no_external_heating": true,
+    "integrated_net_heating_j_m3": 89245.83143308414,
+    "thermal_energy_change_j_m3": 89244.47954885906,
+    "numerical_energy_balance_residual_j_m3": 1.3518842250778107,
+    "ash_exhaust_modeled": false,
+    "fuel_replenishment_modeled": false,
+    "time_s": 5.0,
+    "end_temperature_keV": 11.949384788314216,
+    "end_ash_density_m3": 1.5507190279070382e+18,
+    "initial_deuterium_density_m3": 5e+19,
+    "fuel_consumed_fraction_of_initial_deuterium": 0.031014380558140764,
+    "end_terms": {
+      "reaction_rate_m3_s": 3.643069578783412e+17,
+      "deuterium_density_m3": 4.8449280972092965e+19,
+      "tritium_density_m3": 4.8449280972092965e+19,
+      "helium_ash_density_m3": 1.5507190279070382e+18,
+      "electron_density_m3": 1e+20,
+      "ion_density_m3": 9.844928097209296e+19,
+      "thermal_energy_j_m3": 569897.4697488591,
+      "alpha_deposited_w_m3": 163431.5467445641,
+      "bremsstrahlung_w_m3": 19046.895568053224,
+      "transport_w_m3": 113979.49394977182,
+      "net_heating_w_m3": 30405.157226739087,
+      "charge_balance_proxy_m3": 1e+20,
+      "cumulative_emitted_neutrons_m3": 1.5507190279070382e+18,
+      "initial_nucleon_inventory_proxy_m3": 2.5e+20,
+      "nucleon_inventory_including_neutrons_m3": 2.5e+20,
+      "effective_charge_zeff": 1.0310143805581409
+    },
+    "stop_reason": "duration_reached",
+    "reaction_modeled_not_measured": true,
+    "stable_confinement_demonstrated": false,
+    "physical_fusion_ignition_demonstrated": false
+  },
+  "physical_fusion_gates_all_pass": false,
+  "experimental_ignition": false
+}

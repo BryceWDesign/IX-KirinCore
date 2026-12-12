@@ -1,0 +1,7 @@
+{
+  "evidence_class":"SYNTHETIC",
+  "channels":[
+    {"id":"SYN-COUNT-A","acquisition_group":"SYN-DAQ-A","calibration_id":"NOT_A_CALIBRATION","signal":100,"background":10,"signal_exposure_s":1,"background_exposure_s":1},
+    {"id":"SYN-COUNT-B","acquisition_group":"SYN-DAQ-B","calibration_id":"NOT_A_CALIBRATION","signal":100,"background":10,"signal_exposure_s":1,"background_exposure_s":1}
+  ]
+}

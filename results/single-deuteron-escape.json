@@ -1,0 +1,29 @@
+{
+  "evidence_class": "VACUUM_SINGLE_PARTICLE_SIMULATION",
+  "result": {
+    "steps_completed": 90,
+    "simulated_time_s": 9.000000000000001e-07,
+    "final_position_m": [
+      2.945280459711887e-19,
+      -6.329419412477087e-20,
+      0.4500000000000003
+    ],
+    "final_velocity_m_s": [
+      8.688002327026922e-13,
+      -5.6199788083596414e-14,
+      500000.0
+    ],
+    "initial_kinetic_energy_j": 4.1794797155e-16,
+    "max_relative_energy_error": 0.0,
+    "max_gyro_step_angle_rad": 0.0024602940985370314,
+    "gyro_resolution_warning": false,
+    "boundary_crossed": "positive_end",
+    "escaped_finite_domain": true,
+    "meaning_of_no_escape": "NO_EXIT_IN_FINITE_SIMULATED_TIME_ONLY",
+    "collisions_modeled": false,
+    "self_consistent_plasma_fields": false,
+    "energy_confinement_time_predicted": false,
+    "fusion_plasma_confinement_demonstrated": false,
+    "fusion_ignition_demonstrated": false
+  }
+}

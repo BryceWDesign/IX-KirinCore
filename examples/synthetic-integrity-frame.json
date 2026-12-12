@@ -1,0 +1,12 @@
+{
+  "schema": "kirincore.diagnostic-assurance.v1",
+  "frame_id": "SYNTHETIC-DEMO-001",
+  "acquired_utc": "2026-12-11T00:00:00+00:00",
+  "evidence_class": "SYNTHETIC",
+  "channels": [
+    {"name":"coil_temperature_k","sensor_id":"SYN-COIL-T","acquisition_group":"SYN-GRP-A","unit":"K","value":310.0,"absolute_uncertainty":1.0,"calibration_id":"NOT_PHYSICAL_CALIBRATION","acquired_utc":"2026-12-11T00:00:00+00:00","healthy":true},
+    {"name":"vessel_strain_microstrain","sensor_id":"SYN-STRAIN","acquisition_group":"SYN-GRP-B","unit":"microstrain","value":100.0,"absolute_uncertainty":3.0,"calibration_id":"NOT_PHYSICAL_CALIBRATION","acquired_utc":"2026-12-11T00:00:00+00:00","healthy":true},
+    {"name":"coolant_outlet_temperature_k","sensor_id":"SYN-COOL-T","acquisition_group":"SYN-GRP-C","unit":"K","value":315.0,"absolute_uncertainty":2.0,"calibration_id":"NOT_PHYSICAL_CALIBRATION","acquired_utc":"2026-12-11T00:00:00+00:00","healthy":true},
+    {"name":"vacuum_pressure_pa","sensor_id":"SYN-PRESS","acquisition_group":"SYN-GRP-D","unit":"Pa","value":0.0001,"absolute_uncertainty":0.00002,"calibration_id":"NOT_PHYSICAL_CALIBRATION","acquired_utc":"2026-12-11T00:00:00+00:00","healthy":true}
+  ]
+}

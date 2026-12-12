@@ -1,0 +1,177 @@
+{
+  "schema": "kirincore.topology-feedback.research.v1",
+  "evidence_class": "SYNTHETIC_AND_MANUFACTURED",
+  "toroidal_reference": {
+    "equilibrium_assumed": false,
+    "coil_generated_field": false,
+    "math_divergence_t_per_m": 1.880440247958859e-10,
+    "unbalanced_lorentz_force_n_m3": 4742.929438015318,
+    "surfaces": [
+      {
+        "surface_radius_m": 0.05,
+        "toroidal_turns": 24,
+        "rotational_transform_analytic": 0.19183326093250877,
+        "rotational_transform_trace": 0.19166795701816586,
+        "max_flux_drift_wb_per_radian": 3.3881317890172014e-18,
+        "min_major_cylindrical_radius_m": 1.1500000071244876,
+        "max_major_cylindrical_radius_m": 1.25,
+        "mathematical_nested_flux_surface": true,
+        "physical_coil_source_verified": false,
+        "self_consistent_plasma_equilibrium": false,
+        "stable_finite_length_confinement": false,
+        "fusion_ignition_demonstrated": false
+      },
+      {
+        "surface_radius_m": 0.1,
+        "toroidal_turns": 24,
+        "rotational_transform_analytic": 0.1913321718896224,
+        "rotational_transform_trace": 0.19104004023204355,
+        "max_flux_drift_wb_per_radian": 8.023096076392733e-18,
+        "min_major_cylindrical_radius_m": 1.100000077702636,
+        "max_major_cylindrical_radius_m": 1.3,
+        "mathematical_nested_flux_surface": true,
+        "physical_coil_source_verified": false,
+        "self_consistent_plasma_equilibrium": false,
+        "stable_finite_length_confinement": false,
+        "fusion_ignition_demonstrated": false
+      },
+      {
+        "surface_radius_m": 0.18,
+        "toroidal_turns": 24,
+        "rotational_transform_analytic": 0.18982771135953783,
+        "rotational_transform_trace": 0.18950654897648583,
+        "max_flux_drift_wb_per_radian": 1.2576745200831851e-17,
+        "min_major_cylindrical_radius_m": 1.0200000069847053,
+        "max_major_cylindrical_radius_m": 1.38,
+        "mathematical_nested_flux_surface": true,
+        "physical_coil_source_verified": false,
+        "self_consistent_plasma_equilibrium": false,
+        "stable_finite_length_confinement": false,
+        "fusion_ignition_demonstrated": false
+      }
+    ],
+    "pure_toroidal_control": {
+      "surface_radius_m": 0.1,
+      "toroidal_turns": 24,
+      "rotational_transform_analytic": 0.0,
+      "rotational_transform_trace": 0.0,
+      "max_flux_drift_wb_per_radian": 0.0,
+      "min_major_cylindrical_radius_m": 1.3,
+      "max_major_cylindrical_radius_m": 1.3,
+      "mathematical_nested_flux_surface": true,
+      "physical_coil_source_verified": false,
+      "self_consistent_plasma_equilibrium": false,
+      "stable_finite_length_confinement": false,
+      "fusion_ignition_demonstrated": false
+    },
+    "physical_fusion_gate_passed": false,
+    "interpretation": "Prescribed nested toroidal flux surfaces, not a realizable coil/plasma design."
+  },
+  "offline_feedback": {
+    "healthy": {
+      "schema": "kirincore.offline-feedback.v1",
+      "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+      "proposal_status": "FROZEN_AUDIT_IMPROVED",
+      "sensor_issues": [],
+      "proposed_currents_a": [
+        145.34086819002533,
+        193.35432813339315,
+        122.3408681900254
+      ],
+      "hardware_actuation_authorized": false,
+      "plasma_confinement_demonstrated": false,
+      "fusion_ignition_demonstrated": false,
+      "requested_delta_a": [
+        17.340868190025333,
+        29.354328133393146,
+        17.3408681900254
+      ],
+      "training_residual_before_rms_t": 3.0970867039461e-05,
+      "training_predicted_after_rms_t": 9.010286835167092e-07,
+      "audit_before_rms_t": 3.238065953985757e-05,
+      "audit_after_rms_t": 7.474058224407088e-07,
+      "audit_points_never_used_for_fit": true,
+      "audit_uses_hidden_synthetic_disturbance_only": true
+    },
+    "faults": {
+      "stale": {
+        "schema": "kirincore.offline-feedback.v1",
+        "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+        "proposal_status": "BLOCKED",
+        "sensor_issues": [
+          "STALE_OR_FUTURE_SENSOR"
+        ],
+        "proposed_currents_a": null,
+        "hardware_actuation_authorized": false,
+        "plasma_confinement_demonstrated": false,
+        "fusion_ignition_demonstrated": false
+      },
+      "biased": {
+        "schema": "kirincore.offline-feedback.v1",
+        "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+        "proposal_status": "BLOCKED",
+        "sensor_issues": [
+          "SENSOR_DISAGREEMENT"
+        ],
+        "proposed_currents_a": null,
+        "hardware_actuation_authorized": false,
+        "plasma_confinement_demonstrated": false,
+        "fusion_ignition_demonstrated": false
+      },
+      "shared_acquisition": {
+        "schema": "kirincore.offline-feedback.v1",
+        "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+        "proposal_status": "BLOCKED",
+        "sensor_issues": [
+          "INDEPENDENT_CHANNELS_REQUIRED",
+          "NONINDEPENDENT_OR_REUSED_SENSOR"
+        ],
+        "proposed_currents_a": null,
+        "hardware_actuation_authorized": false,
+        "plasma_confinement_demonstrated": false,
+        "fusion_ignition_demonstrated": false
+      },
+      "uncalibrated": {
+        "schema": "kirincore.offline-feedback.v1",
+        "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+        "proposal_status": "BLOCKED",
+        "sensor_issues": [
+          "UNCALIBRATED_SENSOR"
+        ],
+        "proposed_currents_a": null,
+        "hardware_actuation_authorized": false,
+        "plasma_confinement_demonstrated": false,
+        "fusion_ignition_demonstrated": false
+      }
+    },
+    "all_synthetic": true,
+    "real_plasma_confinement_proven": false
+  },
+  "shared_bias_counterexample": {
+    "schema": "kirincore.offline-feedback.v1",
+    "evidence_class": "SYNTHETIC_VACUUM_FIELD",
+    "proposal_status": "FROZEN_AUDIT_NO_IMPROVEMENT",
+    "sensor_issues": [],
+    "proposed_currents_a": [
+      114.99999999999991,
+      170.00000000000003,
+      135.00000000000009
+    ],
+    "hardware_actuation_authorized": false,
+    "plasma_confinement_demonstrated": false,
+    "fusion_ignition_demonstrated": false,
+    "requested_delta_a": [
+      -20.00000000000009,
+      10.000000000000036,
+      -14.99999999999991
+    ],
+    "training_residual_before_rms_t": 1.1988335482895076e-05,
+    "training_predicted_after_rms_t": 1.150804188705336e-20,
+    "audit_before_rms_t": 0.0,
+    "audit_after_rms_t": 1.1682722722022496e-05,
+    "audit_points_never_used_for_fit": true,
+    "audit_uses_hidden_synthetic_disturbance_only": true,
+    "counterexample": "BOTH_ACQUISITION_GROUPS_SHARE_UNDECLARED_COMMON_MODE_BIAS"
+  },
+  "physical_fusion_gates_passed": 0
+}

@@ -1,0 +1,60 @@
+{
+  "evidence_class": "ZERO_DIMENSIONAL_NUMERICAL_MODEL",
+  "one_power_sample": {
+    "temperature_kev": [
+      10.0
+    ],
+    "hypothetical_net_power_w_m3": [
+      10337.002778000126
+    ],
+    "normalized_log_parameter_sensitivity": [
+      [
+        0.6233766233766227,
+        0.8
+      ]
+    ],
+    "numerical_rank": 1,
+    "singular_values": [
+      1.0141984098648744
+    ],
+    "relative_condition_number": null,
+    "both_unknowns_locally_distinguishable_in_model": false,
+    "actual_confinement_time_measured": false,
+    "actual_alpha_retention_measured": false,
+    "validated_diagnostic_noise_model": false,
+    "experimental_fusion_evidence": false,
+    "scope": "LOCAL_ZERO_DIMENSIONAL_ASSUMPTION_IDENTIFIABILITY_ONLY"
+  },
+  "two_distinct_power_samples": {
+    "temperature_kev": [
+      5.0,
+      20.0
+    ],
+    "hypothetical_net_power_w_m3": [
+      -45435.59625265263,
+      254878.52511189488
+    ],
+    "normalized_log_parameter_sensitivity": [
+      [
+        1.0,
+        0.3033333333333337
+      ],
+      [
+        0.3265306122448978,
+        0.8
+      ]
+    ],
+    "numerical_rank": 2,
+    "singular_values": [
+      1.2305019545665439,
+      0.5696475152689197
+    ],
+    "relative_condition_number": 2.160111159241426,
+    "both_unknowns_locally_distinguishable_in_model": true,
+    "actual_confinement_time_measured": false,
+    "actual_alpha_retention_measured": false,
+    "validated_diagnostic_noise_model": false,
+    "experimental_fusion_evidence": false,
+    "scope": "LOCAL_ZERO_DIMENSIONAL_ASSUMPTION_IDENTIFIABILITY_ONLY"
+  }
+}

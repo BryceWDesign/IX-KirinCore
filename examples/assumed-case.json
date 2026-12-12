@@ -1,0 +1,8 @@
+{
+  "evidence_class": "HYPOTHETICAL_ASSUMPTIONS_NOT_HARDWARE",
+  "plasma": {"density_ions_m3": 1e20, "ion_temp_kev": 10, "electron_temp_kev": 10,
+     "deuterium_fraction": 0.5, "alpha_deposition": 0.8, "beta_limit": 0.5},
+  "transport": {"radius_m": 0.09, "length_m": 0.32,
+     "open_area_fraction": 0.05, "cross_field_diffusivity_m2_s": 1.0},
+  "physical_fusion_evidence": false
+}
